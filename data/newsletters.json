@@ -1,8 +1,57 @@
 {
-  "generatedAt": "2026-11-30T01:49:27.485Z",
-  "count": 11,
-  "currentEdition": "2026-11",
+  "generatedAt": "2026-12-01T09:16:26.203Z",
+  "count": 12,
+  "currentEdition": "2026-12",
   "editions": [
+    {
+      "id": "2026-12",
+      "year": 2026,
+      "month": 12,
+      "monthLabel": "December 2026",
+      "subject": "Microsoft Copilot monthly update — December 2026",
+      "title": "December 2026 Copilot Update",
+      "intro": "A customer-ready roundup of the most important Microsoft Copilot news, practical ideas and upcoming capabilities from December 2026.",
+      "feature": {
+        "title": "What’s new in Dynamics 365 Finance: Greater financial agility for a more resilient and profitable business",
+        "summary": "Explore what's new in Dynamics 365 Finance, from AI-powered financial processes and Copilot experiences to global capabilities that help finance teams work more efficiently. The post What’s new in Dynamics 365 Finance: Greater financial agi",
+        "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/30/dynamics-365-finance-whats-new/",
+        "date": "2026-11-30T19:00:00.000Z",
+        "label": "Microsoft Dynamics 365 Blog",
+        "kind": "blog"
+      },
+      "stories": [],
+      "reads": [],
+      "prompt": {
+        "title": "Design a monthly impact review",
+        "text": "Using these updates, design a monthly Copilot impact review. Include adoption signals, qualitative feedback, business outcome measures, risks to watch, and decisions leaders should make."
+      },
+      "roadmap": [
+        {
+          "title": "Power Apps: Manage model-driven app AI features from consolidated settings",
+          "description": "Consolidated AI settings make it easier for makers and admins to find and manage AI capabilities for model-driven apps across two complementary surfaces. In Maker Studio, the Settings dialog in the model app form designer adds a new…",
+          "status": "Rolling out",
+          "availability": "October CY2026",
+          "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=574104",
+          "product": "Power Apps"
+        },
+        {
+          "title": "Outlook: Copilot Chat available in shared and delegate mailboxes",
+          "description": "Shared mailbox users and delegates with read and manage (full access) and/or mail folder-level permission will now be able to access Copilot Chat directly from their shared and delegate mailboxes in classic Outlook, when added as a…",
+          "status": "Rolling out",
+          "availability": "November CY2026",
+          "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573698",
+          "product": "Outlook"
+        },
+        {
+          "title": "Microsoft Teams: AI-powered notes for in-person meetings with Facilitator in Teams Rooms on Android",
+          "description": "In addition to capturing real-time notes and meeting outcomes during scheduled or hybrid meetings, the Facilitator agent assists you with notes, decisions and actions for in-person meetings in Teams Rooms on Android. Simply invite…",
+          "status": "Rolling out",
+          "availability": "November CY2026",
+          "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=560700",
+          "product": "Microsoft Teams"
+        }
+      ]
+    },
     {
       "id": "2026-11",
       "year": 2026,

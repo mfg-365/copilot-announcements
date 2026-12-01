@@ -1,12 +1,172 @@
 {
-  "generatedAt": "2026-11-30T01:49:25.794Z",
+  "generatedAt": "2026-12-01T09:16:24.527Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
-  "totalCopilotFeatures": 898,
+  "totalCopilotFeatures": 901,
   "counts": {
-    "inDevelopment": 168,
-    "rollingOut": 32
+    "inDevelopment": 169,
+    "rollingOut": 31
   },
   "items": [
+    {
+      "id": 582254,
+      "title": "Microsoft Teams: Sensitivity label inheritance for meeting recordings and notes",
+      "description": "Meeting recordings and notes now automatically inherit your meeting’s sensitivity label. When admins enable label inheritance in the sensitivity label policy, any labeled meeting applies the same label to its MP4 recording and Loop note, ensuring access controls and data handling rules carry forward consistently. This also ensures that Copilot and agent responses based on transcripts accurately reflect the meeting’s sensitivity, keeping confidential content protected end to end.",
+      "status": "In development",
+      "products": [
+        "Microsoft Teams"
+      ],
+      "platforms": [
+        "Android",
+        "Desktop",
+        "iOS",
+        "Mac"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-11-30T23:56:15",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582254"
+    },
+    {
+      "id": 582072,
+      "title": "Dynamics 365 Sales: Configure the fields AI-powered Data Enrichment updates and test the agent before rollout",
+      "description": "AI-powered Data Enrichment now shows admins which fields the agent updates and lets them test it on a sample email or meeting before sellers see any suggestions. Both are available automatically in the Data Enrichment settings, so admins can tune the agent on their own data and roll it out with confidence. See the fields the agent updates: For each record type the agent enriches, admins see the fields it selected and the instruction it follows to fill each one. Tune fields and instructions: Admins can add or remove fields, up to 40 per record type, and edit the instruction for any field. Instructions that an admin edits stay as written. Test on a sample: Admins enter a sample email, or a Teams meeting with its attendees and transcript, and run a test. See the record it matches: The agent finds the opportunity or lead that the email or meeting belongs to, the same way it does when it runs for sellers, and shows the related contacts and accounts. Review suggestions before sellers do: Results show the suggested field updates and stakeholders the way sellers see them, so admins can adjust instructions and test again. Safe to try: Test runs don't create or change any records in Dynamics 365 Sales. Availability Field Value Release Channel Weekly Version 2701.3 Applies to Model-driven apps Feature Scope Admins or makers",
+      "status": "In development",
+      "products": [
+        "Dynamics 365 Sales"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-11-30T23:56:15",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582072"
+    },
+    {
+      "id": 581902,
+      "title": "Dynamics 365 Project Operations: Project Level Policy Documents",
+      "description": "Lets projects use their own time, expense, and material policy documents when the Approvals Agent reviews submitted entries. Project-specific rules can reflect individual customer agreements or delivery requirements, while organization-wide policies remain the fallback for entry types without a project policy.",
+      "status": "In development",
+      "products": [
+        "Dynamics 365 Project Operations"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "June CY2027",
+      "preview": "December CY2025",
+      "modified": "2026-11-30T23:56:15",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581902"
+    },
+    {
+      "id": 581795,
+      "title": "Microsoft Copilot (Microsoft 365): Customize copy behavior on Copilot",
+      "description": "Customize how citations are copied Choose whether citations are included when you copy a Copilot response. Keep Copy with sources turned on to include citations with your copied content, making it easier to preserve and reference the original sources. Turn it off when you want clean text that’s ready to paste and reuse without removing citations manually. Copy citations is on by default",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "December CY2026",
+      "preview": "",
+      "modified": "2026-11-30T23:56:15",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581795"
+    },
+    {
+      "id": 581736,
+      "title": "Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot",
+      "description": "Enhanced prompt categories provide a detailed view of Copilot Chat usage by users with a Microsoft 365 Copilot license. Copilot Chat prompts are classified into 13 categories and 41 subcategories, which show how users apply Copilot Chat in their work. The enhanced categories replace the four legacy prompt categories in the Microsoft Copilot Dashboard: \"Ask and find,\" \"Catch up,\" \"Draft and brainstorm\" and \"Other.\"",
+      "status": "In development",
+      "products": [
+        "Microsoft Viva",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "December CY2026",
+      "preview": "",
+      "modified": "2026-11-30T23:56:15",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581736"
+    },
+    {
+      "id": 574104,
+      "title": "Power Apps: Manage model-driven app AI features from consolidated settings",
+      "description": "Consolidated AI settings make it easier for makers and admins to find and manage AI capabilities for model-driven apps across two complementary surfaces. In Maker Studio, the Settings dialog in the model app form designer adds a new top-level Copilot and AI tab. Makers can see and adjust all available AI options for the app in one place instead of finding them scattered among all the other settings. In the Power Platform admin center, model-driven app AI settings are consolidated from Environment > Settings into Copilot Hub > Power Apps . This provides a central location for settings such as Generative pages, Copilot in apps, and the in-app AI skills. The in-app skill settings are organized into these groups: Data entry: Form fill assistance. Summary: Row summaries. Data analysis: AI-generated charts and natural-language search and filtering. Labels and descriptions are aligned across Maker Studio and Copilot Hub so makers and admins can understand how the controls relate. As part of this consolidation, the old model-driven app AI switches under Environment > Settings will also be retired and removed. Availability Field Value Applies to Model-driven apps Release Channel Weekly Version 2610.3 Feature Scope Admins or makers",
+      "status": "Rolling out",
+      "products": [
+        "Power Apps"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "October CY2026",
+      "preview": "",
+      "modified": "2026-11-30T23:56:15",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=574104"
+    },
+    {
+      "id": 568072,
+      "title": "Microsoft Viva: Copilot Dashboard - Targeted Audience Surveys",
+      "description": "Targeted Audience Surveys let change leaders launch a Copilot Pulse survey directly from the Copilot Dashboard to all licensed or active users. Audiences update automatically using Insights data and respect existing dashboard filters like organization and job function, with privacy protected through population-level reporting only. Pair adoption metrics with employee sentiment in just a few clicks.",
+      "status": "In development",
+      "products": [
+        "Microsoft Viva"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "January CY2027",
+      "preview": "September CY2026",
+      "modified": "2026-11-30T23:56:15",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=568072"
+    },
+    {
+      "id": 547749,
+      "title": "Microsoft Viva: Copilot Analytics - Export metrics in the Copilot Dashboard at Day Level",
+      "description": "This feature enables users to export fresher row-level Copilot metrics from the Copilot Dashboard for reporting and deeper analysis at day level. #copilotcontrolsystem",
+      "status": "In development",
+      "products": [
+        "Microsoft Viva",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "December CY2026",
+      "preview": "May CY2026",
+      "modified": "2026-11-30T23:56:15",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=547749"
+    },
     {
       "id": 578862,
       "title": "Microsoft Viva: Access Management for Copilot Analytics",
@@ -1055,25 +1215,6 @@
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577841"
     },
     {
-      "id": 574364,
-      "title": "Dynamics 365 Sales: Choose the data sources AI-powered Data Enrichment uses, including CRM notes",
-      "description": "AI-powered Data Enrichment now lets admins choose which data sources the agent uses to enrich records. Outlook emails, Teams meetings, and the new CRM notes source each have their own control toggle, and the agent keeps running as long as at least one source is toggled on. Admins no longer need to connect every permission before they create the agent. With CRM notes, the agent extracts insights from manual notes added to supported records and uses them to enrich those records, with no tenant admin consent needed to use CRM notes. Only notes added by users with a Dynamics 365 Sales Premium license are used, and Dataverse search is needed only for emails and Teams meetings, since notes are already linked to their records. These control toggles are available automatically. Admins can turn each source on or off in the Agent behavior section of the Data Enrichment settings. Outlook emails and Teams meetings stay off until their permissions are connected, and connecting a permission never turns a source on by itself. For organizations already using the agent, CRM notes is off by default and a banner lets admins know it's available. For new organizations, CRM notes is on by default. Availability Field Value Release Channel Weekly Version 2610.4 Applies to Model-driven apps Feature Scope Admins or makers",
-      "status": "Rolling out",
-      "products": [
-        "Dynamics 365 Sales"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "October CY2026",
-      "preview": "",
-      "modified": "2026-11-17T18:36:41",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=574364"
-    },
-    {
       "id": 567007,
       "title": "Outlook: New Copilot entry point in Classic Outlook",
       "description": "We've introduced a new experience for Copilot in the apps—a consistent entry point across apps that sits above your work and understands the context beneath it. Rather than scattering touchpoints across the interface, it anchors Copilot as one connected system across Microsoft 365, surfacing relevant actions that help you stay in flow. With this release, we are rolling out this new experience - already available across other Outlook endpoints, as well as in Word, Excel and PowerPoint - to classic Outlook.",
@@ -1801,29 +1942,6 @@
       "preview": "",
       "modified": "2026-11-05T23:59:28",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=578868"
-    },
-    {
-      "id": 578864,
-      "title": "Microsoft 365 Copilot (Microsoft 365): Accounting skills",
-      "description": "Streamline corporate accounting work New accounting capabilities in Excel and Cowork help accountants spend less time on repetitive, manual tasks in the places they already work, including: • Reconcile accounts with confidence: Compare balances and transactions, identify discrepancies, and prepare reconciling items for review. • Prepare journal entries faster: Draft accruals, reclassifications, allocations, reversals, and recurring entries, with checks for required inputs and balanced entries. • Turn results into clear reporting: Analyze financial performance against plan, identify key drivers, and prepare reporting that explains what changed and why. Additional capabilities span audit, tax, FP&A, compliance, and training. Learn more about the full set of accounting capabilities here. Accountants are already putting these capabilities to work. In seven days of limited Insiders availability, more than 8,000 unique users invoked accounting skills over 44,000 times across more than 18,000 Copilot conversations. Across Excel and Cowork, finance professionals will also have the option to start an audit trail whenever they invoke an accounting capability. If selected, this will create a record in their chat history of what Copilot changed and why. This is available today in Excel and coming soon to Cowork.",
-      "status": "In development",
-      "products": [
-        "Excel",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Desktop",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "November CY2026",
-      "preview": "October CY2026",
-      "modified": "2026-11-05T23:59:28",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=578864"
     },
     {
       "id": 573611,
@@ -3873,27 +3991,6 @@
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571663"
     },
     {
-      "id": 569424,
-      "title": "Excel: Excel canvas",
-      "description": "A Copilot-generated canvas that turns workbook data into a polished, interactive view of key visualizations, metrics, and insights. As workbook data changes, it automatically updates to reflect the latest information. Users can modify the canvas by chatting with Copilot.",
-      "status": "Rolling out",
-      "products": [
-        "Excel"
-      ],
-      "platforms": [
-        "Desktop",
-        "Web"
-      ],
-      "releasePhase": [
-        "Current Channel",
-        "General Availability"
-      ],
-      "availability": "September CY2026",
-      "preview": "",
-      "modified": "2026-10-15T22:47:30",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569424"
-    },
-    {
       "id": 500872,
       "title": "Microsoft Copilot (Microsoft 365): Export Copilot metrics in the Copilot Dashboard",
       "description": "This enables users to export row-level Copilot metrics from the Copilot Dashboard for reporting and deeper analysis.",
@@ -4000,25 +4097,6 @@
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=574124"
     },
     {
-      "id": 574104,
-      "title": "Power Apps: Manage model-driven app AI features from consolidated settings",
-      "description": "Consolidated AI settings make it easier for makers and admins to find and manage AI capabilities for model-driven apps across two complementary surfaces. In Maker Studio, the Settings dialog in the model app form designer adds a new top-level Copilot and AI tab. Makers can see and adjust all available AI options for the app in one place instead of finding them scattered among all the other settings. In the Power Platform admin center, model-driven app AI settings are consolidated from Environment > Settings into Copilot Hub > Power Apps . This provides a central location for settings such as Generative pages, Copilot in apps, and the in-app AI skills. The in-app skill settings are organized into these groups: Data entry: Form fill assistance. Summary: Row summaries. Data analysis: AI-generated charts and natural-language search and filtering. Labels and descriptions are aligned across Maker Studio and Copilot Hub so makers and admins can understand how the controls relate. As part of this consolidation, the old model-driven app AI switches under Environment > Settings will also be retired and removed. Availability Field Value Applies to Model-driven apps Release Channel Weekly Version 2610.3 Feature Scope Admins or makers",
-      "status": "In development",
-      "products": [
-        "Power Apps"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "October CY2026",
-      "preview": "",
-      "modified": "2026-10-13T23:01:05",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=574104"
-    },
-    {
       "id": 573705,
       "title": "Dynamics 365 Supply Chain Management: Procurement Agent - Define custom scenarios for agent-generated supplier emails",
       "description": "Business end-users and buyers can define and maintain their own outbound follow-up scenarios and use them wherever built-in scenarios are used today: Scenario maintenance — a dedicated setup page where users create, edit, and maintain custom follow-up scenarios. Each scenario carries its own name, the instructions that shape the email the agent writes, and the business entity it applies to. Scenario-driven configuration — follow-up configurations are built around the chosen scenario, so criteria, email content, and agent behavior all follow the scenario the user selected. Scenario-driven runtime — when the agent runs, it generates and sends messages according to the selected scenario's intent and instructions. Self-describing configuration history — scenario details are captured with each saved configuration, so the audit history of an agent configuration remains readable even if the underlying scenario definition is later changed or removed.",
@@ -4036,90 +4114,6 @@
       "preview": "",
       "modified": "2026-10-13T23:01:05",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573705"
-    },
-    {
-      "id": 570870,
-      "title": "Work IQ: Microsoft IQ",
-      "description": "Provide a unified intelligence layer that helps agents discover, reason over, and use organizational knowledge.",
-      "status": "In development",
-      "products": [
-        "Work IQ",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "November CY2026",
-      "modified": "2026-10-13T23:01:05",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570870"
-    },
-    {
-      "id": 570868,
-      "title": "Work IQ: REST endpoint tools",
-      "description": "Enable agents to use supported REST endpoints as tools through governed Work IQ integrations.",
-      "status": "In development",
-      "products": [
-        "Work IQ",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Developer"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "November CY2026",
-      "preview": "October CY2026",
-      "modified": "2026-10-13T23:01:05",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570868"
-    },
-    {
-      "id": 570852,
-      "title": "Work IQ: A2A and MCP elicitation",
-      "description": "Enable A2A and MCP tasks to request missing information or authorization and then resume.",
-      "status": "In development",
-      "products": [
-        "Work IQ",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "November CY2026",
-      "preview": "October CY2026",
-      "modified": "2026-10-13T23:01:05",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570852"
-    },
-    {
-      "id": 570851,
-      "title": "Work IQ: A2A and MCP long running tasks",
-      "description": "Enable durable long-running A2A and MCP tasks with progress tracking, later result retrieval, and cancellation.",
-      "status": "In development",
-      "products": [
-        "Work IQ",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Developer"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "November CY2026",
-      "preview": "October CY2026",
-      "modified": "2026-10-13T23:01:05",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570851"
     }
   ]
 }
