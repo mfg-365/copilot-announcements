@@ -1,12 +1,215 @@
 {
-  "generatedAt": "2026-12-01T09:16:24.527Z",
+  "generatedAt": "2026-12-02T15:57:37.569Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
-  "totalCopilotFeatures": 901,
+  "totalCopilotFeatures": 911,
   "counts": {
-    "inDevelopment": 169,
-    "rollingOut": 31
+    "inDevelopment": 171,
+    "rollingOut": 29
   },
   "items": [
+    {
+      "id": 582253,
+      "title": "Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF",
+      "description": "Users can now export their chat responses to more formats, including PowerPoint, Excel, and PDF documents. Exports are now model-generated, allowing content to be transformed seamlessly across formats, making content easier to edit, share, and use across Microsoft 365.",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Desktop",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "December CY2026",
+      "preview": "",
+      "modified": "2026-12-01T23:59:32",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582253"
+    },
+    {
+      "id": 582069,
+      "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Organize shared workspace content into sections",
+      "description": "In Copilot Workspaces, you can now group files, pages, and other content into named sections such as Planning, Research, and Deliverables. Create and reorder sections, move content between them, and expand or collapse each section as needed. Everyone in the workspace sees the same organization.",
+      "status": "In development",
+      "products": [
+        "Microsoft 365 app",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-01T23:59:32",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582069"
+    },
+    {
+      "id": 582068,
+      "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Add an existing Project as a reference",
+      "description": "In Copilot Workspaces, you can now link an existing Project in Copilot from \"Add content\" just like you add files and other references. Copilot in the Workspace can use supported files from the project’s context and outputs to inform chat responses in the workspace, without copying those files.",
+      "status": "In development",
+      "products": [
+        "Microsoft 365 app",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-01T23:59:32",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582068"
+    },
+    {
+      "id": 582057,
+      "title": "Power Automate: Invoke LLM with expanded model and tool support in desktop flows",
+      "description": "We're expanding the Invoke LLM action in Power Automate for desktop, enabling makers to incorporate AI-powered reasoning, content processing, and tool-based capabilities into their desktop flows. Makers can connect to their preferred AI models, submit natural language prompts, process files, and use model-generated responses in subsequent automation steps. This enables organizations to combine AI-powered intelligence with traditional desktop automation. What's new Bring your own model: Connect to models available through Microsoft Foundry or compatible OpenAI API endpoints. Choose models hosted in the cloud, on-premises, or locally on compatible devices. Natural language prompting: Send instructions to the selected model to perform tasks such as interpreting information, classifying content, summarizing text, or generating responses. File processing: Attach files to prompts for AI-powered document processing, information extraction, summarization, and OCR, depending on the selected model's capabilities. Extend AI capabilities with tools: When using Microsoft Foundry, enable the model to access tools exposed through MCP servers available in Power Platform, including Work IQ. This allows models to retrieve information and interact with supported services as part of their execution. Integration with desktop flows: Use model-generated responses in subsequent Power Automate for desktop actions, combining AI-powered processing with deterministic automation steps. Supported models and requirements Invoke LLM supports models available through Microsoft Foundry and compatible OpenAI API endpoints. Customers configure their preferred model provider, connection, and model. File processing and tool-calling capabilities depend on the selected model and provider. Data handling: Prompts and attached files are sent to the configured model endpoint. Customers should ensure their deployment meets their organization's security and data-handling requirements",
+      "status": "In development",
+      "products": [
+        "Power Automate"
+      ],
+      "platforms": [
+        "Desktop"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "March CY2027",
+      "preview": "January CY2027",
+      "modified": "2026-12-01T23:59:32",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582057"
+    },
+    {
+      "id": 582054,
+      "title": "Microsoft Clipchamp: Create videos from PowerPoint with Copilot",
+      "description": "We're introducing a new way to transform PowerPoint presentations into engaging, shareable videos using Copilot and Clipchamp. Users can create videos directly from PowerPoint, making it easier to repurpose existing presentations into compelling video content.",
+      "status": "In development",
+      "products": [
+        "Microsoft Clipchamp"
+      ],
+      "platforms": [
+        "Desktop",
+        "Mac"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "December CY2026",
+      "preview": "",
+      "modified": "2026-12-01T23:59:32",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582054"
+    },
+    {
+      "id": 581966,
+      "title": "Dynamics 365 Finance: Financial Close Center",
+      "description": "Run and steer the financial close in Dynamics 365 Finance from one workspace, with a live view of close progress, risk by legal entity, task dependencies and blockers. Turn your existing close checklist into a period plan, choose which tasks are completed manually or by AI agents, and keep finance in control with role-based visibility and results you can review.",
+      "status": "In development",
+      "products": [
+        "Dynamics 365 Finance"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "April CY2027",
+      "preview": "March CY2027",
+      "modified": "2026-12-01T23:59:32",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581966"
+    },
+    {
+      "id": 581786,
+      "title": "Microsoft Power Platform governance and administration: Operational health metrics for Power Pages sites in Power Platform Monitor",
+      "description": "What's changing: Power Pages sites now appear in Monitor in the Power Platform admin center. Admins can track site health in the same place they already monitor apps, flows and agents. Each site shows three daily metrics with 30 days of history: Session count Average session duration Page load time (P75) How this affects your organization: IT and Operations teams can view operational health metrics for Power Pages sites in one list, showing site type, environment, the three metrics and when the data was last refreshed. Selecting a site shows 30-day charts for each metric. This helps admins connect a change, such as a new deployment, to a rise in errors or slower page loads. Nothing is required to turn this on other than enabling tenant level analytics. Alerts and recommendations for Power Pages are planned for a later release. What you can do to prepare: In the Power Platform admin center, open Monitor and select Power Pages to review site health across your tenant.",
+      "status": "In development",
+      "products": [
+        "Microsoft Power Platform governance and administration"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "January CY2027",
+      "preview": "December CY2026",
+      "modified": "2026-12-01T23:59:32",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581786"
+    },
+    {
+      "id": 581785,
+      "title": "Microsoft Power Platform governance and administration: Low-latency alerts and metrics in Monitor",
+      "description": "What's changing: Monitor can now check alert rules on business-critical resources every hour instead of once a day. When admins create an alert rule, they can set the Data review period to 1 hour for a supported metric on a specific app, flow or agent. You can edit the Data review period on an alert rule once it has been set. The rule is checked against hourly data and can fire each hour that its threshold is crossed. Admins can also switch the metric chart to an hourly view to see what happened over the last 24 hours. For example, if the success rate of an approval flow drops during the morning peak, admins hear about it within hours instead of the next day. How this affects your organization: Metrics and products supported in the Power Platform admin center: Canvas and code apps: time to interactive, app open success rate, data request latency and data request success rate Model-driven apps: app open success rate Cloud flows: success rate Copilot Studio agents: agent session success rate Metrics and products supported in the Microsoft 365 admin center: Copilot Managed Runtime apps: time to interactive, app open success rate, data request latency, data request success rate and app session count Limits: Low-latency rules apply to one resource each, with one hourly rule per resource per metric. In each experience, every tenant has up to 10 hourly rules. Hourly rules that are turned off still count toward the limit. These alert rules are not real time. Rules are checked hourly once data is available. What you can do to prepare: Pick the few resources where finding a problem the same day matters most. To create a rule for Power Platform assets, open Monitor in the Power Platform admin center, select a resource and choose + New alert rule. Pick a metric marked with the clock icon and set the Data review period to 1 hour. To create a rule for Copilot Managed Runtime apps, go to the Microsoft 365 admin center, click on Apps in the left navigation, then all Apps. Select your desired app from the list, click on \"Monitor\" in the resource pane, and then + New alert rule. Pick a metric and set Data review period to 1 hour. Learn more: Power Platform: https://learn.microsoft.com/en-us/power-platform/admin/monitoring/alerts Copilot Managed Runtime apps: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/visibility-monitoring?view=o365-worldwide",
+      "status": "In development",
+      "products": [
+        "Microsoft Power Platform governance and administration",
+        "Microsoft 365 admin center"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "March CY2027",
+      "preview": "November CY2026",
+      "modified": "2026-12-01T23:59:32",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581785"
+    },
+    {
+      "id": 581784,
+      "title": "Microsoft Power Platform governance and administration: Export Monitor metrics via API or PAC CLI",
+      "description": "What's changing: Tenant admins can now export Monitor metrics out of the Power Platform admin center or the Microsoft admin center through a new Power Platform API endpoint or the Power Platform CLI (PAC CLI). The export returns daily metric totals for selected resources in OpenTelemetry (OTLP JSON) format. Admins can store the data in a location they manage and use it to: Keep history beyond Monitor's 30-day window Share insights with operations colleagues who don't have access to Monitor Combine Monitor data with other operational data in OpenTelemetry-compatible tools such as Datadog or Splunk How this affects your organization: Supported resources: Power Apps (canvas, model-driven and code apps), Power Automate (cloud and desktop flows) and Copilot Studio agents and Copilot Managed Runtime apps. What each request covers: one environment, resource type, and 1–10 resource IDs. Dates must be at least one day old and within the last 30 days. What isn't included: Exports contain daily totals only, with no hourly, real-time or current-day data. Logs, recommendation text and triggered-alert records aren't included. Who can export: Only tenant admins during the preview. Environment admins will be supported in a future release What admins manage: Exports don't schedule themselves or deliver data anywhere. Your organization controls storage, scheduling, ingestion, retention and access to exported copies. What you can do to prepare: Turn on tenant-level analytics in the Power Platform admin center so that Monitor metrics are available. Decide where exported data will be stored, who can access it and how long it's kept. List the resource IDs you want to export and set up a regular export schedule.",
+      "status": "In development",
+      "products": [
+        "Microsoft Power Platform governance and administration",
+        "Microsoft 365 admin center"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "February CY2027",
+      "preview": "November CY2026",
+      "modified": "2026-12-01T23:59:32",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581784"
+    },
+    {
+      "id": 580874,
+      "title": "Microsoft Clipchamp: Copilot features and interface improvements for Clipchamp Player in web app",
+      "description": "Enhancements to the Copilot experience in Clipchamp Player help deliver insights from your videos faster on the web. Ask questions, understand key information, and interact with video content through a familiar Microsoft 365 Copilot experience, all without leaving the player.",
+      "status": "In development",
+      "products": [
+        "Microsoft Clipchamp"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "December CY2026",
+      "preview": "",
+      "modified": "2026-12-01T23:59:32",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=580874"
+    },
     {
       "id": 582254,
       "title": "Microsoft Teams: Sensitivity label inheritance for meeting recordings and notes",
@@ -19,15 +222,59 @@
         "Android",
         "Desktop",
         "iOS",
-        "Mac"
+        "Mac",
+        "Web"
       ],
       "releasePhase": [
         "General Availability"
       ],
       "availability": "January CY2027",
       "preview": "",
-      "modified": "2026-11-30T23:56:15",
+      "modified": "2026-12-01T23:59:32",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582254"
+    },
+    {
+      "id": 570651,
+      "title": "Work IQ: Real Time Transcripts",
+      "description": "Enable applications and agents to access Microsoft Teams meeting transcripts in real time for assistance and insights.",
+      "status": "In development",
+      "products": [
+        "Microsoft Teams",
+        "Microsoft Copilot (Microsoft 365)",
+        "Work IQ"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "December CY2026",
+      "preview": "September CY2026",
+      "modified": "2026-12-01T23:59:32",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570651"
+    },
+    {
+      "id": 472030,
+      "title": "Microsoft Purview compliance portal: Data Lifecycle Management - Retention based on Last Accessed for files in OneDrive and SharePoint",
+      "description": "This creates the ability to apply Retention to each SharePoint or OneDrive item based on when it was last accessed by a user. #copilotcontrolsystem",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)",
+        "Microsoft Purview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "March CY2027",
+      "preview": "January CY2027",
+      "modified": "2026-12-01T23:59:32",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=472030"
     },
     {
       "id": 582072,
@@ -2287,26 +2534,6 @@
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573602"
     },
     {
-      "id": 571299,
-      "title": "Microsoft Teams: Ask Copilot from Search on Mobile",
-      "description": "Get answers without leaving search. As you type in the Teams search bar, you'll see an option to ask Copilot alongside search results. You can also select Ask Copilot from the search results page to turn your query into a Copilot conversation, helping you quickly find information, get answers, and ask follow-up questions in context.",
-      "status": "Rolling out",
-      "products": [
-        "Microsoft Teams"
-      ],
-      "platforms": [
-        "Android",
-        "iOS"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "November CY2026",
-      "preview": "",
-      "modified": "2026-11-04T00:02:09",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571299"
-    },
-    {
       "id": 578898,
       "title": "Dynamics 365 Sales: Autonomously generate quotes and drive sales with Sales Development Agent",
       "description": "Sales Development Agent (SDA) can take leads from qualified opportunities to closed deals. Key capabilities include: Generating quotes through D365S as well as 1P/3P systems and sharing them with customers to company branded templates. Connectivity to quoting and transaction systems managed through Agent 365 MCP registry. Answer questions about the quote and adjust details based on customer feedback. Facilitate customers completing self-service transactions. Escalating to human sellers when customers are blocked and need human intervention. Configuration through interactive chat experience with each agent instance.",
@@ -2754,30 +2981,6 @@
       "preview": "October CY2026",
       "modified": "2026-10-27T23:05:02",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575275"
-    },
-    {
-      "id": 569214,
-      "title": "Microsoft Teams: Copilot Chat for chats, channels, calls, and meetings in GCC, GCC High, and DoD",
-      "description": "Copilot Chat will soon be available across chats, channels, calls, and meetings, helping users stay informed and catch up quickly.",
-      "status": "Rolling out",
-      "products": [
-        "Microsoft Teams",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Android",
-        "Desktop",
-        "iOS",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "October CY2026",
-      "preview": "",
-      "modified": "2026-10-27T23:05:02",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569214"
     },
     {
       "id": 567670,
@@ -3516,28 +3719,6 @@
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570652"
     },
     {
-      "id": 570651,
-      "title": "Work IQ: Real Time Transcripts",
-      "description": "Enable applications and agents to access Microsoft Teams meeting transcripts in real time for assistance and insights.",
-      "status": "In development",
-      "products": [
-        "Microsoft Teams",
-        "Microsoft Copilot (Microsoft 365)",
-        "Work IQ"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "November CY2026",
-      "preview": "September CY2026",
-      "modified": "2026-10-19T23:15:15",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570651"
-    },
-    {
       "id": 570427,
       "title": "Microsoft Teams: Meeting Shared Files",
       "description": "The new Meeting Shared Files feature allows users to add relevant files and links to their meeting for easy access and to automatically share that content with all meeting participants. AI in the meeting, like the Facilitator agent, uses these files for targeted grounding to answer questions and enhance skill functionality.",
@@ -3927,193 +4108,6 @@
       "preview": "July CY2026",
       "modified": "2026-10-16T17:39:48",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576636"
-    },
-    {
-      "id": 576634,
-      "title": "Dynamics 365 Contact Center: Administrator experiences - Use industry templates to set up autonomous contact centers",
-      "description": "This release introduces industry-specific templates that simplify the creation and deployment of autonomous contact centers. Organizations can start with a preconfigured template in Copilot Service admin center > Service Operations Agent and deploy an autonomous customer service experience in just a few clicks, significantly reducing the setup effort required to design agents, workflows, and service journeys from the ground up. The templates are built around common industry scenarios and best practices, helping organizations quickly establish operational autonomous contact centers while maintaining flexibility for customization as business needs evolve. Users can leverage these templates as a foundation and extend them to meet their specific customer service requirements. These templates enable organizations to rapidly launch autonomous contact centers, reduce implementation complexity, and begin delivering AI-powered customer support with minimal configuration effort. In this release, templates are available for the retail and telecom industries. Business Value: Accelerate the deployment of autonomous contact centers with prebuilt industry templates designed to help organizations get up and running in minutes rather than weeks. These ready-to-use templates reduce the complexity of designing autonomous customer service experiences from scratch, enabling businesses to quickly realize the benefits of AI-powered customer engagement, automated issue resolution, and around-the-clock service availability. Enabled for: Enabled for admins/makers/marketers automatically",
-      "status": "In development",
-      "products": [
-        "Dynamics 365 Contact Center"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "June CY2027",
-      "preview": "July CY2026",
-      "modified": "2026-10-16T17:39:44",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576634"
-    },
-    {
-      "id": 573696,
-      "title": "SharePoint: Copilot Search in SharePoint and OneDrive",
-      "description": "Copilot Search brings AI-powered, natural-language search to SharePoint and OneDrive, combining relevant results, AI-generated summaries with source references, intuitive filters, and a seamless handoff to Copilot.",
-      "status": "In development",
-      "products": [
-        "OneDrive",
-        "SharePoint"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Targeted Release"
-      ],
-      "availability": "January CY2027",
-      "preview": "October CY2026",
-      "modified": "2026-10-15T22:47:30",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573696"
-    },
-    {
-      "id": 571663,
-      "title": "Dynamics 365 Field Service: Microsoft Copilot in Field Service Mobile app",
-      "description": "Microsoft Copilot in the Dynamics 365 Field Service mobile app brings conversational AI chat capabilities directly to frontline workers. Once enabled, technicians can ask natural-language questions about Dynamics 365 Field Service data and receive contextual answers based on the app experience and their organization’s Dataverse data. With standard capabilities, Dataverse Q&A supports questions such as “What is the work history of this asset?” or “Who worked on this job last?” Organizations can also extend the with custom experiences and agents available to frontline and back-office users.",
-      "status": "In development",
-      "products": [
-        "Dynamics 365 Field Service"
-      ],
-      "platforms": [
-        "Android",
-        "Desktop",
-        "iOS"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "February CY2027",
-      "preview": "",
-      "modified": "2026-10-15T22:47:30",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571663"
-    },
-    {
-      "id": 500872,
-      "title": "Microsoft Copilot (Microsoft 365): Export Copilot metrics in the Copilot Dashboard",
-      "description": "This enables users to export row-level Copilot metrics from the Copilot Dashboard for reporting and deeper analysis.",
-      "status": "In development",
-      "products": [
-        "Microsoft Viva",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "November CY2026",
-      "preview": "October CY2026",
-      "modified": "2026-10-15T22:47:30",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=500872"
-    },
-    {
-      "id": 573168,
-      "title": "Planner: Planner Agent in Copilot V2 Improvements",
-      "description": "Planner Agent brings Planner’s intelligent work management directly into Copilot Chat, enabling users to create, update, and manage personal tasks and shared basic plans without switching context. Integrated across Microsoft 365, it provides insights into priorities, deadlines, and at-risk work, along with interactive task cards to help users stay organized and keep work moving. Building on the initial launch, planned improvements include: Improved context handling and support for larger plans. Higher-quality responses through model upgrades, refined prompts, and better grounding. Greater reliability and reduced latency for more consistent, responsive interactions. Expanded task management capabilities, including broader task assignment support. User experience enhancements to make managing tasks and plans in Copilot Chat more intuitive. New capabilities, including scheduled task catch-ups.",
-      "status": "In development",
-      "products": [
-        "Planner"
-      ],
-      "platforms": [
-        "Desktop",
-        "Teams and Surface Devices",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "October CY2026",
-      "preview": "",
-      "modified": "2026-10-14T23:01:02",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573168"
-    },
-    {
-      "id": 575298,
-      "title": "SharePoint: Agent chat web part",
-      "description": "This is a new web part available for modern page editors in SharePoint. The web part can be configured to use any M365 Copilot agent.",
-      "status": "In development",
-      "products": [
-        "SharePoint"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "November CY2026",
-      "modified": "2026-10-13T23:01:05",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575298"
-    },
-    {
-      "id": 575287,
-      "title": "Microsoft Purview: Data Loss Prevention-Admin Units Support for Copilot & Cowork DLP",
-      "description": "Microsoft Purview Data Loss Prevention is extending Administrative Units support to Microsoft 365 Copilot, Copilot Chat, and Cowork. This enables organizations to delegate management of supported Copilot DLP policies to administrators within their assigned Administrative Units, supporting regional, departmental, and regulatory boundaries without granting tenant-wide policy-management permissions. Existing tenant-wide policies continue to apply, and configuration is optional for organizations choosing to use Administrative Unit (AU)-scoped management.",
-      "status": "In development",
-      "products": [
-        "Microsoft Purview"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "November CY2026",
-      "preview": "October CY2026",
-      "modified": "2026-10-13T23:01:05",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575287"
-    },
-    {
-      "id": 574124,
-      "title": "Dynamics 365 Commerce: Enable MCP tools for POS returns",
-      "description": "This feature provides reusable MCP tools for Store Commerce POS returns. These tools expose Commerce return capabilities as structured actions that customers, partners, and agent developers can use to build conversational or agentic return experiences. The tools enable agentic experiences to look up the original purchase using supported identifiers such as receipt, order, invoice, or confirmation number; retrieve matching transactions and returnable lines; identify items that are returnable, partially returnable, already returned, or not returnable; create a return using selected lines, quantities, and reason codes; determine eligible refund options for original-tender refund scenarios; and execute eligible original-tender refunds through existing Commerce return and payment logic. The tools can also explain return eligibility, policy restrictions, and why specific lines may or may not be returnable. They can analyze prior returns and refunds to surface duplicate-refund risk, frequent-return patterns, cross-store return history, or other return-risk indicators. Tool responses provide structured data that host experiences can use to present return details, choices, summaries, and next steps in the experience they build. Customers can use these tools from POS-embedded agents, chat-based copilots, workflow orchestrators, or other agentic surfaces. Setup is performed by an administrator, IT owner, or implementation partner. Customers configure the host surface, authorize the agent or integration to call the tools, and maintain existing Commerce return policies, reason codes, tender rules, and payment configuration.",
-      "status": "In development",
-      "products": [
-        "Dynamics 365 Commerce"
-      ],
-      "platforms": [
-        "Android",
-        "Desktop",
-        "iOS",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "March CY2027",
-      "preview": "October CY2026",
-      "modified": "2026-10-13T23:01:05",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=574124"
-    },
-    {
-      "id": 573705,
-      "title": "Dynamics 365 Supply Chain Management: Procurement Agent - Define custom scenarios for agent-generated supplier emails",
-      "description": "Business end-users and buyers can define and maintain their own outbound follow-up scenarios and use them wherever built-in scenarios are used today: Scenario maintenance — a dedicated setup page where users create, edit, and maintain custom follow-up scenarios. Each scenario carries its own name, the instructions that shape the email the agent writes, and the business entity it applies to. Scenario-driven configuration — follow-up configurations are built around the chosen scenario, so criteria, email content, and agent behavior all follow the scenario the user selected. Scenario-driven runtime — when the agent runs, it generates and sends messages according to the selected scenario's intent and instructions. Self-describing configuration history — scenario details are captured with each saved configuration, so the audit history of an agent configuration remains readable even if the underlying scenario definition is later changed or removed.",
-      "status": "In development",
-      "products": [
-        "Dynamics 365 Supply Chain Management"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "December CY2026",
-      "preview": "",
-      "modified": "2026-10-13T23:01:05",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573705"
     }
   ]
 }

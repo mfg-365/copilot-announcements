@@ -1,87 +1,103 @@
 {
-  "generatedAt": "2026-12-01T09:16:26.156Z",
+  "generatedAt": "2026-12-02T15:57:39.540Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-01T09:16:26.156Z"
+      "checkedAt": "2026-12-02T15:57:39.540Z"
     },
     {
       "source": "Microsoft Dynamics 365 Blog",
       "url": "https://www.microsoft.com/en-us/dynamics-365/blog/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-01T09:16:26.156Z"
+      "checkedAt": "2026-12-02T15:57:39.540Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-01T09:16:26.156Z"
+      "checkedAt": "2026-12-02T15:57:39.540Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-01T09:16:26.156Z"
+      "checkedAt": "2026-12-02T15:57:39.540Z"
     },
     {
       "source": "Microsoft Agent 365 Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=agent-365-blog",
       "itemCount": 16,
-      "checkedAt": "2026-12-01T09:16:26.156Z"
+      "checkedAt": "2026-12-02T15:57:39.540Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-01T09:16:26.156Z"
+      "checkedAt": "2026-12-02T15:57:39.540Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-01T09:16:26.156Z"
+      "checkedAt": "2026-12-02T15:57:39.540Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-01T09:16:26.156Z"
+      "checkedAt": "2026-12-02T15:57:39.540Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-01T09:16:26.156Z"
+      "checkedAt": "2026-12-02T15:57:39.540Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 15,
-      "checkedAt": "2026-12-01T09:16:26.156Z"
+      "checkedAt": "2026-12-02T15:57:39.540Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
-      "itemCount": 6,
-      "checkedAt": "2026-12-01T09:16:26.156Z"
+      "itemCount": 5,
+      "checkedAt": "2026-12-02T15:57:39.540Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 7,
-      "checkedAt": "2026-12-01T09:16:26.156Z"
+      "checkedAt": "2026-12-02T15:57:39.540Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 7,
-      "checkedAt": "2026-12-01T09:16:26.156Z"
+      "checkedAt": "2026-12-02T15:57:39.540Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "Expanding the availability of Copilot",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/expanding-the-availability-of-copilot/ba-p/4578077",
+      "description": "We've seen the transformative power Microsoft Copilot can have when it's embedded in an organization. More than 90% of the Fortune 500 companies use Copilot, and we want every employee to achieve more with Copilot, regardless of how or wher",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-12-01T19:00:00.000Z"
+    },
+    {
+      "title": "A more powerful Excel: New functions and Copilot capabilities",
+      "link": "https://techcommunity.microsoft.com/t5/excel-blog/a-more-powerful-excel-new-functions-and-copilot-capabilities/ba-p/4573868",
+      "description": "We just unveiled what's next for Excel at the Microsoft Excel World Championship. As AI takes on more complex work, what Excel can do matters more than ever. So we're innovating in two ways: making Excel itself more powerful and expanding w",
+      "categories": [],
+      "source": "Excel Blog (Tech Community)",
+      "date": "2026-12-01T17:31:45.000Z"
+    },
     {
       "title": "What’s new in Dynamics 365 Finance: Greater financial agility for a more resilient and profitable business",
       "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/30/dynamics-365-finance-whats-new/",
@@ -908,22 +924,6 @@
       "categories": [],
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "date": "2026-09-03T12:00:00.000Z"
-    },
-    {
-      "title": "What's New in Copilot in SharePoint: September 2026",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/what-s-new-in-copilot-in-sharepoint-september-2026/ba-p/4535422",
-      "description": "Your monthly roundup of what's new in Copilot in SharePoint. Copilot in SharePoint helps you do more with your content — ask questions, run workflows, and create sites, pages, interactive reports, and Office files using natural language. Th",
-      "categories": [],
-      "source": "Microsoft SharePoint Blog (Tech Community)",
-      "date": "2026-09-02T23:26:40.000Z"
-    },
-    {
-      "title": "New and improved: GitHub Copilot harness, agent skills, and richer context",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-github-copilot-harness-agent-skills-and-richer-context/",
-      "description": "Explore the latest Copilot Studio updates, including the GitHub Copilot harness and new ways for agents to use skills, enterprise knowledge, and more. The post New and improved: GitHub Copilot harness, agent skills, and richer context appea",
-      "categories": [],
-      "source": "Microsoft Copilot Studio Blog",
-      "date": "2026-09-02T17:30:00.000Z"
     }
   ]
 }
