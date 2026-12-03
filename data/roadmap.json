@@ -1,12 +1,75 @@
 {
-  "generatedAt": "2026-12-02T15:57:37.569Z",
+  "generatedAt": "2026-12-03T20:26:36.402Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
-  "totalCopilotFeatures": 911,
+  "totalCopilotFeatures": 904,
   "counts": {
-    "inDevelopment": 171,
-    "rollingOut": 29
+    "inDevelopment": 170,
+    "rollingOut": 30
   },
   "items": [
+    {
+      "id": 571885,
+      "title": "Word: legal plugin",
+      "description": "Understand, summarize, edit, review and draft legal documents with Copilot in Word.",
+      "status": "In development",
+      "products": [
+        "Word",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Desktop"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "January CY2027",
+      "preview": "April CY2026",
+      "modified": "2026-12-02T23:58:27",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571885"
+    },
+    {
+      "id": 577401,
+      "title": "Microsoft Teams: Facilitator in GCC",
+      "description": "Facilitator is coming to Microsoft Teams meetings in GCC. The Facilitator agent can help capture notes in real time, answers questions about the meeting, and help keep the agenda and discussion on track. A Microsoft 365 Copilot license is required to use Facilitator.",
+      "status": "Rolling out",
+      "products": [
+        "Microsoft Teams"
+      ],
+      "platforms": [
+        "Desktop",
+        "Mac",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "December CY2026",
+      "preview": "",
+      "modified": "2026-12-02T23:58:27",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577401"
+    },
+    {
+      "id": 576637,
+      "title": "Dynamics 365 Sales: Seller experiences - Clone and share Sales Development agent configuration across teams",
+      "description": "As a sales leader, you can configure a Sales Development agent once, then share or clone its configuration across your organization. Distribute the agent’s playbook, guidelines, guardrails, and settings to other business units to provide a consistent experience across sales teams. The feature supports these capabilities: Export a configuration : In Teams, ask the source agent to package its configuration into a file. For example, enter Export your configuration. Import a configuration : Attach the exported file to a new agent, then ask the agent to apply the configuration. Create a one-time copy : The copied configuration is a snapshot, not a synchronized connection. Changes made later to the source agent aren’t automatically applied to the target agent. Knowledge sources, such as uploaded documents, FAQs, and URLs, aren’t included in the exported configuration. Add them directly to the target agent after importing the configuration. Business Value: Scaling your sales operations just got easier. Instead of manually configuring each Sales Development agent from scratch, you can now set up an agent once with your organization's best practices and guardrails, then share or clone it across your entire team. This means faster deployment, consistent outreach to prospects, and more time for your sellers to build relationships instead of repetitive work. Whether you're expanding to new markets or rolling out agents across multiple business units, you'll maintain quality and compliance while reducing the time it takes to get your agent up and running. Enabled for: Enabled by admins/makers/marketers for end users Availability Field Value Release Channel Not applicable] Version 2027 release wave 1 (planned) Applies to Model-driven apps Feature Scope Users (enabled by admins or makers)",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)",
+        "Dynamics 365 Sales"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "April CY2027",
+      "preview": "August CY2026",
+      "modified": "2026-12-02T23:58:27",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576637"
+    },
     {
       "id": 582253,
       "title": "Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF",
@@ -1420,27 +1483,6 @@
       "preview": "October CY2026",
       "modified": "2026-11-17T18:36:41",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571887"
-    },
-    {
-      "id": 571885,
-      "title": "Word: legal plugin",
-      "description": "Understand, summarize, edit, review and draft legal documents with Copilot in Word.",
-      "status": "In development",
-      "products": [
-        "Word",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Desktop"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "December CY2026",
-      "preview": "April CY2026",
-      "modified": "2026-11-17T18:36:41",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571885"
     },
     {
       "id": 577841,
@@ -3165,27 +3207,6 @@
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577878"
     },
     {
-      "id": 577401,
-      "title": "Microsoft Teams: Facilitator in GCC",
-      "description": "Facilitator is coming to Microsoft Teams meetings in GCC. The Facilitator agent can help capture notes in real time, answers questions about the meeting, and help keep the agenda and discussion on track. A Microsoft 365 Copilot license is required to use Facilitator.",
-      "status": "In development",
-      "products": [
-        "Microsoft Teams"
-      ],
-      "platforms": [
-        "Desktop",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "December CY2026",
-      "preview": "",
-      "modified": "2026-10-23T21:59:27",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577401"
-    },
-    {
       "id": 568368,
       "title": "Outlook: Copilot Chat pop-out for Outlook for Mac and iPad",
       "description": "Copilot Chat remains accessible within an Outlook app window but now can also be popped out to float over the main Outlook app window. Popping out Copilot Chat allows people to switch contexts or have more space for what they are working on in Outlook and control the space and form that Copilot Chat takes on screen. When you open Copilot chat and click the pop-out button, Copilot will open separately over the main Outlook window.",
@@ -4066,27 +4087,6 @@
       "preview": "March CY2027",
       "modified": "2026-10-16T19:08:26",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576741"
-    },
-    {
-      "id": 576637,
-      "title": "Dynamics 365 Sales: Seller experiences - Clone and share Sales Development agent configuration across teams",
-      "description": "As a sales leader, you can configure a Sales Development agent once, then share or clone its configuration across your organization. Distribute the agent’s playbook, guidelines, guardrails, and settings to other business units to provide a consistent experience across sales teams. The feature supports these capabilities: Export a configuration : In Teams, ask the source agent to package its configuration into a file. For example, enter Export your configuration. Import a configuration : Attach the exported file to a new agent, then ask the agent to apply the configuration. Create a one-time copy : The copied configuration is a snapshot, not a synchronized connection. Changes made later to the source agent aren’t automatically applied to the target agent. Knowledge sources, such as uploaded documents, FAQs, and URLs, aren’t included in the exported configuration. Add them directly to the target agent after importing the configuration. Business Value: Scaling your sales operations just got easier. Instead of manually configuring each Sales Development agent from scratch, you can now set up an agent once with your organization's best practices and guardrails, then share or clone it across your entire team. This means faster deployment, consistent outreach to prospects, and more time for your sellers to build relationships instead of repetitive work. Whether you're expanding to new markets or rolling out agents across multiple business units, you'll maintain quality and compliance while reducing the time it takes to get your agent up and running. Enabled for: Enabled by admins/makers/marketers for end users",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)",
-        "Dynamics 365 Sales"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "April CY2027",
-      "preview": "August CY2026",
-      "modified": "2026-10-16T17:39:50",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576637"
     },
     {
       "id": 576636,
