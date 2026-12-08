@@ -1,87 +1,115 @@
 {
-  "generatedAt": "2026-12-07T01:45:44.705Z",
+  "generatedAt": "2026-12-08T06:39:59.112Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-07T01:45:44.705Z"
+      "checkedAt": "2026-12-08T06:39:59.112Z"
     },
     {
       "source": "Microsoft Dynamics 365 Blog",
       "url": "https://www.microsoft.com/en-us/dynamics-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-07T01:45:44.705Z"
+      "checkedAt": "2026-12-08T06:39:59.112Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-07T01:45:44.705Z"
+      "checkedAt": "2026-12-08T06:39:59.112Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-07T01:45:44.705Z"
+      "checkedAt": "2026-12-08T06:39:59.112Z"
     },
     {
       "source": "Microsoft Agent 365 Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=agent-365-blog",
       "itemCount": 16,
-      "checkedAt": "2026-12-07T01:45:44.705Z"
+      "checkedAt": "2026-12-08T06:39:59.112Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-07T01:45:44.705Z"
+      "checkedAt": "2026-12-08T06:39:59.112Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-07T01:45:44.705Z"
+      "checkedAt": "2026-12-08T06:39:59.112Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-07T01:45:44.705Z"
+      "checkedAt": "2026-12-08T06:39:59.112Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-07T01:45:44.705Z"
+      "checkedAt": "2026-12-08T06:39:59.112Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-07T01:45:44.705Z"
+      "checkedAt": "2026-12-08T06:39:59.112Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 5,
-      "checkedAt": "2026-12-07T01:45:44.705Z"
+      "checkedAt": "2026-12-08T06:39:59.112Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 8,
-      "checkedAt": "2026-12-07T01:45:44.705Z"
+      "checkedAt": "2026-12-08T06:39:59.112Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 6,
-      "checkedAt": "2026-12-07T01:45:44.705Z"
+      "checkedAt": "2026-12-08T06:39:59.112Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "What’s new in Dynamics 365 Field Service: Improve service performance and unlock new revenue opportunities",
+      "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/whats-new-dynamics-365-field-service/",
+      "description": "Discover what’s new in Dynamics 365 Field Service, including AI-powered scheduling, asset maintenance, mobile capabilities, and new service models. The post What’s new in Dynamics 365 Field Service: Improve service performance and unlock ne",
+      "categories": [
+        "AI"
+      ],
+      "source": "Microsoft Dynamics 365 Blog",
+      "date": "2026-12-07T19:00:00.000Z"
+    },
+    {
+      "title": "B2B commerce with Dynamics 365: Simplify complex buying",
+      "link": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/07/b2b-commerce-with-dynamics-365-simplify-complex-buying/",
+      "description": "Discover how B2B commerce is evolving across digital self-service, trade counter sales, ERP, and agent-assisted experiences to support the way businesses actually buy. The post B2B commerce with Dynamics 365: Simplify complex buying appeare",
+      "categories": [],
+      "source": "Microsoft Dynamics 365 Blog",
+      "date": "2026-12-07T17:00:00.000Z"
+    },
+    {
+      "title": "Service Agent in Microsoft 365: Scale customer service across your organization",
+      "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/service-agent-microsoft-365/",
+      "description": "Service Agent in Microsoft 365 brings autonomous service capabilities into the flow of work, helping employees resolve issues, coordinate follow-up, and deliver consistent customer experiences across the enterprise. The post Service Agent i",
+      "categories": [
+        "AI"
+      ],
+      "source": "Microsoft Dynamics 365 Blog",
+      "date": "2026-12-07T16:00:00.000Z"
+    },
     {
       "title": "What’s new in Dynamics 365 Project Operations: Turn project performance into more profitable growth",
       "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-project-operations-profitable-growth/",
@@ -897,32 +925,6 @@
       "categories": [],
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "date": "2026-09-16T19:14:46.000Z"
-    },
-    {
-      "title": "Managing apps built in Copilot Studio",
-      "link": "https://techcommunity.microsoft.com/t5/copilot-studio-blog/managing-apps-built-in-copilot-studio/ba-p/4556774",
-      "description": "Last week we announced app building in Copilot Studio and Copilot Cowork . Makers can now describe business outcomes and produce full-stack apps with built-in source control, deployment stages, and version isolation—all on Microsoft-hosted ",
-      "categories": [],
-      "source": "Copilot Studio Blog (Tech Community)",
-      "date": "2026-09-15T20:09:00.000Z"
-    },
-    {
-      "title": "Introducing Microsoft 365 G7: Intelligence + Trust for the mission ahead",
-      "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/us-government/2026/09/15/introducing-microsoft-365-g7-intelligence-trust-for-the-mission-ahead/",
-      "description": "Microsoft 365 G7 brings AI, Copilot, agent governance, security, and compliance together to help government agencies modernize securely. The post Introducing Microsoft 365 G7: Intelligence + Trust for the mission ahead appeared first on Mic",
-      "categories": [
-        "AI"
-      ],
-      "source": "Microsoft 365 Blog",
-      "date": "2026-09-15T15:00:00.000Z"
-    },
-    {
-      "title": "Brand Kit and Skills in Copilot in PowerPoint",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/brand-kit-and-skills-in-copilot-in-powerpoint/ba-p/4554932",
-      "description": "You have a presentation to finish by the end of the day, but instead of focusing on the story, you are searching for the latest template, fixing fonts and colors, and repeating the same review steps you completed last time. What should be a",
-      "categories": [],
-      "source": "Microsoft Copilot Blog (Tech Community)",
-      "date": "2026-09-14T15:00:00.000Z"
     }
   ]
 }
