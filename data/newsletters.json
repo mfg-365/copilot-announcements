@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:39:59.161Z",
+  "generatedAt": "2026-12-09T04:34:23.220Z",
   "count": 12,
   "currentEdition": "2026-12",
   "editions": [
@@ -12,14 +12,40 @@
       "title": "December 2026 Copilot Update",
       "intro": "A customer-ready roundup of the most important Microsoft Copilot news, practical ideas and upcoming capabilities from December 2026.",
       "feature": {
-        "title": "What’s new in Dynamics 365 Field Service: Improve service performance and unlock new revenue opportunities",
-        "summary": "Discover what’s new in Dynamics 365 Field Service, including AI-powered scheduling, asset maintenance, mobile capabilities, and new service models. The post What’s new in Dynamics 365 Field Service: Improve service performance and unlock ne",
-        "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/whats-new-dynamics-365-field-service/",
-        "date": "2026-12-07T19:00:00.000Z",
+        "title": "What’s new in Dynamics 365 Commerce: Turn changing buying behavior into profitable growth",
+        "summary": "Discover the latest Dynamics 365 Commerce innovations across Copilot and agents, B2B selling, mobile POS, pricing, inventory, fulfillment, and extensibility. The post What’s new in Dynamics 365 Commerce: Turn changing buying behavior into p",
+        "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/08/whats-new-dynamics-365-commerce/",
+        "date": "2026-12-08T17:00:00.000Z",
         "label": "Microsoft Dynamics 365 Blog",
         "kind": "blog"
       },
       "stories": [
+        {
+          "title": "Extend Copilot with the expertise and systems your business already runs on",
+          "summary": "At Microsoft Ignite last month, we shared how Copilot is expanding with Home, Cowork, Code, Autopilot, and new plugins for functional teams. The most valuable AI at work is grounded in the context of your work, and as organizations become F",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/extend-copilot-with-the-expertise-and-systems-your-business/ba-p/4580082",
+          "date": "2026-12-08T17:00:00.000Z",
+          "label": "Microsoft Copilot Blog (Tech Community)",
+          "kind": "blog"
+        },
+        {
+          "title": "Secure and govern Microsoft Copilot and Cowork: Ignite 2026 updates",
+          "summary": "Every conversation about AI adoption eventually becomes a conversation about trust. Leaders already know Copilot is useful. They want to know whether they can turn it on broadly without losing control of their data. Microsoft Copilot is bui",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026/ba-p/4580096",
+          "date": "2026-12-08T16:00:00.000Z",
+          "label": "Microsoft Copilot Blog (Tech Community)",
+          "kind": "blog"
+        },
+        {
+          "title": "What’s new in Dynamics 365 Field Service: Improve service performance and unlock new revenue opportunities",
+          "summary": "Discover what’s new in Dynamics 365 Field Service, including AI-powered scheduling, asset maintenance, mobile capabilities, and new service models. The post What’s new in Dynamics 365 Field Service: Improve service performance and unlock ne",
+          "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/07/whats-new-dynamics-365-field-service/",
+          "date": "2026-12-07T19:00:00.000Z",
+          "label": "Microsoft Dynamics 365 Blog",
+          "kind": "blog"
+        }
+      ],
+      "reads": [
         {
           "title": "B2B commerce with Dynamics 365: Simplify complex buying",
           "summary": "Discover how B2B commerce is evolving across digital self-service, trade counter sales, ERP, and agent-assisted experiences to support the way businesses actually buy. The post B2B commerce with Dynamics 365: Simplify complex buying appeare",
@@ -43,39 +69,13 @@
           "date": "2026-12-04T19:52:03.000Z",
           "label": "Microsoft Dynamics 365 Blog",
           "kind": "blog"
-        }
-      ],
-      "reads": [
+        },
         {
           "title": "What's New in Microsoft Teams | October - December 2026",
           "summary": "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile, get AI-generated m",
           "link": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
           "date": "2026-12-04T17:20:46.000Z",
           "label": "Microsoft Teams Blog (Tech Community)",
-          "kind": "blog"
-        },
-        {
-          "title": "What's New in Copilot in SharePoint: December 2026",
-          "summary": "Your monthly roundup of what's new in Copilot in SharePoint and OneDrive. This month’s updates are about putting the content you already have to work. You can now save live dashboards as views in your lists and libraries. The reports Copilo",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/what-s-new-in-copilot-in-sharepoint-december-2026/ba-p/4535424",
-          "date": "2026-12-03T14:00:00.000Z",
-          "label": "Microsoft SharePoint Blog (Tech Community)",
-          "kind": "blog"
-        },
-        {
-          "title": "What’s new in Dynamics 365 Human Resources",
-          "summary": "Explore the latest Dynamics 365 Human Resources innovations across Copilot, recruiting, onboarding, talent development, benefits, absence management, and workforce insights. The post What’s new in Dynamics 365 Human Resources appeared first",
-          "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/02/ynamics-365-human-resources-innovations/",
-          "date": "2026-12-02T20:27:02.000Z",
-          "label": "Microsoft Dynamics 365 Blog",
-          "kind": "blog"
-        },
-        {
-          "title": "Expanding the availability of Copilot",
-          "summary": "We've seen the transformative power Microsoft Copilot can have when it's embedded in an organization. More than 90% of the Fortune 500 companies use Copilot, and we want every employee to achieve more with Copilot, regardless of how or wher",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/expanding-the-availability-of-copilot/ba-p/4578077",
-          "date": "2026-12-01T19:00:00.000Z",
-          "label": "Microsoft Copilot Blog (Tech Community)",
           "kind": "blog"
         }
       ],
@@ -85,28 +85,28 @@
       },
       "roadmap": [
         {
-          "title": "Microsoft Contact Center Intelligence: conversational agent builder",
-          "description": "The new Contact Center Intelligence Conversational Agent Builder provides an end-to-end experience for creating and managing omnichannel conversational agents across voice and chat. Makers can author, test, evaluate, deploy, and monitor…",
+          "title": "Dynamics 365 Contact Center: Biometric authentication and fraud detection",
+          "description": "Together, voice biometric authentication and fraud detection deliver business value by reducing fraud and agent operating costs in contact centers (note: these two capabilities can be used independently or together). Voice biometric…",
           "status": "Rolling out",
           "availability": "November CY2026",
-          "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575273",
-          "product": "Microsoft Contact Center Intelligence"
+          "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575281",
+          "product": "Dynamics 365 Contact Center"
         },
         {
-          "title": "Microsoft Teams: Copilot in the Queues app on Mobile",
-          "description": "Agents and supervisors can use Copilot in the Queues app on Mobile to quickly understand and follow up on customer conversations. From shared call history, users can ask questions about a past call and use Copilot to surface relevant…",
+          "title": "OneNote: Multimodal capture in Copilot Notebooks (Windows)",
+          "description": "Capture on Windows helps you bring conversations and ideas from meetings, brainstorming sessions, and everyday work into Copilot Notebooks. Capture audio, images, and notes in one experience, then let Copilot turn them into structured…",
           "status": "Rolling out",
           "availability": "December CY2026",
-          "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=578859",
-          "product": "Microsoft Teams"
+          "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=566322",
+          "product": "OneNote"
         },
         {
-          "title": "Copilot app mode handoffs",
-          "description": "The Chat experience in the Copilot app will suggest a better-fit mode based on the user's prompt, if applicable. For example, it will suggest Cowork or other supported modes as they become available. Users will see a suggestion card after…",
+          "title": "Microsoft Viva: Copilot Analytics - Export metrics from Agent Dashboard",
+          "description": "Users can export de-identified, row-level agent metrics and attributes from the Agent Dashboard. Exported data provides detailed insights into agent usage and user-level agent interactions across the organization, with personal…",
           "status": "Rolling out",
           "availability": "November CY2026",
-          "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577841",
-          "product": "Microsoft Copilot (Microsoft 365)"
+          "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=560538",
+          "product": "Microsoft Viva"
         }
       ]
     },
