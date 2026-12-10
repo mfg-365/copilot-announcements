@@ -1,12 +1,97 @@
 {
-  "generatedAt": "2026-12-09T04:34:21.337Z",
+  "generatedAt": "2026-12-10T08:44:07.031Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
-  "totalCopilotFeatures": 911,
+  "totalCopilotFeatures": 914,
   "counts": {
     "inDevelopment": 169,
     "rollingOut": 31
   },
   "items": [
+    {
+      "id": 583106,
+      "title": "Microsoft Copilot (Microsoft 365): Polished HTML reports by default in SharePoint",
+      "description": "When you ask Microsoft Copilot in SharePoint to create an HTML report or dashboard from files in a document library or from a list, Copilot now applies a built-in design skill automatically. Reports get a consistent, professional look: clean layouts, color used to show status and meaning, accessible charts, and clearly formatted numbers. If your organization or site already provides its own design skill or instructions, Copilot uses those instead. No admin action is required.",
+      "status": "In development",
+      "products": [
+        "SharePoint",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-10T00:09:47",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583106"
+    },
+    {
+      "id": 582978,
+      "title": "Microsoft Edge: Skills Recorder",
+      "description": "Teach Copilot Cowork a repeatable browser workflow by demonstrating it in Microsoft Edge. Skills Recorder turns your actions into a reusable personal skill that you can review, save, and ask Cowork to run later.",
+      "status": "In development",
+      "products": [
+        "Microsoft Edge",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "March CY2027",
+      "preview": "December CY2026",
+      "modified": "2026-12-10T00:09:47",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582978"
+    },
+    {
+      "id": 581897,
+      "title": "Dynamics 365 Project Operations: Expense Agent using MCP & business skills",
+      "description": "The Expense Agent in Dynamics 365 Project Operations takes the manual work out of expense reporting by automatically creating, itemizing and matching expenses. With MCP and business skills, you can also manage your expenses by chatting with an assistant on Microsoft Teams. Employees can now spend less time managing expenses, and finance teams can get more accurate, policy-ready expense reports faster.",
+      "status": "In development",
+      "products": [
+        "Dynamics 365 Project Operations"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "August CY2027",
+      "preview": "January CY2027",
+      "modified": "2026-12-10T00:09:47",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581897"
+    },
+    {
+      "id": 577399,
+      "title": "Microsoft Teams: Enhanced Copilot and AI controls for meetings",
+      "description": "Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.",
+      "status": "In development",
+      "products": [
+        "Microsoft Teams"
+      ],
+      "platforms": [
+        "Android",
+        "Desktop",
+        "iOS",
+        "Mac",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "January CY2027",
+      "preview": "January CY2027",
+      "modified": "2026-12-10T00:09:47",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577399"
+    },
     {
       "id": 581796,
       "title": "Dynamics 365 Finance: Business Skills for Dynamics 365 Business Performance Planning",
@@ -133,30 +218,6 @@
       "preview": "February CY2026",
       "modified": "2026-12-09T00:12:07",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=578068"
-    },
-    {
-      "id": 577399,
-      "title": "Microsoft Teams: Enhanced Copilot and AI controls for meetings",
-      "description": "Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.",
-      "status": "In development",
-      "products": [
-        "Microsoft Teams"
-      ],
-      "platforms": [
-        "Android",
-        "Desktop",
-        "iOS",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "December CY2026",
-      "modified": "2026-12-09T00:12:07",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577399"
     },
     {
       "id": 570651,
@@ -4050,69 +4111,6 @@
       "preview": "April CY2026",
       "modified": "2026-10-22T23:45:34",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577809"
-    },
-    {
-      "id": 577807,
-      "title": "Dynamics 365 Field Service: Optimize resource scheduling - Optimize schedules with Scheduling Operations Agent",
-      "description": "Dispatchers often spend considerable time and energy reviewing and adjusting each technician's schedule as conditions change throughout the workday: A technician has one or more cancellations in the afternoon. To fill the open slots, what requirements optimally keep promise windows, prefer high-priority work, and locate work around the same neighborhoods that the technician is due to travel to? A technician is running over the planned time for the current booking. As a result, they're late for the next booking, and the delay might cascade to subsequent bookings. How do you best adjust the bookings for the remainder of the day? A technician recovers from illness sooner than expected and is now available for work earlier than planned. What's the best way to schedule work for them when they return? A technician’s schedule contains a lot of low-priority work that isn't due for weeks. How can you improve the schedule with work that better meets desired business goals? A technician’s schedule for the day is built manually or with the schedule assistant. How can you rearrange the schedule so that the resource’s travel time is reduced? In each case, the dispatcher needs to assess the situation, determine which business goals apply, and then update the schedule manually, one booking at a time. With this release of the Scheduling Operations Agent, dispatchers can ask Copilot to provide the best schedule for the affected technician. Within seconds, the dispatcher gets a suggested schedule for review and can apply the updates. You can direct Copilot to optimize for the business goal you want, such as maximizing technician usage or work order priority. Copilot intelligently chooses among existing bookings and new unfulfilled work orders based on factors like skillset match, territories, and customer promise windows. Users can access the feature from the Copilot side pane anywhere within the Dynamics 365 Field Service application. Business Value: The Scheduling Operations Agent for Dynamics 365 Field Service enables dispatchers to quickly and easily optimize schedules for technicians as conditions change throughout the workday, so they can significantly improve their productivity. Dispatchers can ask Copilot to optimize schedules and address issues such as traffic delays, double bookings, or last-minute cancellations that often result in conflicts, gaps, or idle time in a technician's schedule. Instruct Copilot to achieve the desired business objective, such as maximizing technician usage or work order priority while considering factors like skillset match, territories, and promised time windows. Enabled for: Enabled by admins/makers/marketers for end users",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)",
-        "Dynamics 365 Field Service"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "March CY2027",
-      "preview": "June CY2025",
-      "modified": "2026-10-22T23:45:32",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577807"
-    },
-    {
-      "id": 577418,
-      "title": "Dynamics 365 Customer Insights - Journeys: Create journeys in minutes with Journey Creation Agent",
-      "description": "You simply describe in everyday words what you want to create and the Journey Creation Agent builds the journey for you. With Journey Creation Agent, you can: Use an AI-powered, guided experience for optimized outcomes. Build in minutes with no technical jargon, complex setup, or cold start. Use natural language to describe the journey you want to create. Drive results–the agent interprets your goal and asks relevant follow-up questions to refine your intent and ensure accuracy. Scenario A campaign manager wants to re-engage inactive customers but has no time to build a journey from scratch. The manager simply types, “Send a re-engagement email to customers who haven’t purchased in 90 days, follow up with a reminder with a discount.” The journey is instantly generated, with the right audience, content, and structure.",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)",
-        "Dynamics 365 Customer Insights - Journeys"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "April CY2027",
-      "preview": "June CY2026",
-      "modified": "2026-10-22T22:58:40",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577418"
-    },
-    {
-      "id": 577417,
-      "title": "Dynamics 365 Customer Insights - Journeys: Improve engagement and message timing with Outreach Optimization Agent",
-      "description": "Add the Outreach Optimization Agent to your journey, select the emails you want delivered, and let the agent handle timing and cadence automatically. With Outreach Optimization Agent, you can: Start with an intelligent baseline : Outreach Optimization Agent automatically creates a baseline messaging plan for your audience by analyzing overall historical engagement patterns, producing a smart, generic plan that is designed to work well for most customers before any individual optimization kicks in. Listen to incoming interactions and adapt the plan in real time : The agent continuously monitors incoming signals, including engagement and non-responsiveness, and adjusts follow-up timing and cadence, or exits the plan based on whether the goal is progressing or has been achieved. Respect quiet times : The agent enforces quiet time settings as a hard constraint, ensuring that messages are never sent outside approved communication windows, even if engagement data suggests otherwise. Scenario A global retail brand uses Outreach Optimization Agent in a seasonal campaign to re-engage customers. Unlike previous efforts with fixed schedules and repeated reminders, the agent creates a smart baseline plan, then adjusts message timing for each customer based on their engagement. It slows or stops follow-ups when customers show interest and spaces out reminders for unresponsive customers, all while respecting quiet times and consent. This leads to better engagement and less message fatigue, with minimal manual intervention.",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)",
-        "Dynamics 365 Customer Insights - Journeys"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "April CY2027",
-      "preview": "July CY2026",
-      "modified": "2026-10-22T22:58:40",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577417"
     }
   ]
 }

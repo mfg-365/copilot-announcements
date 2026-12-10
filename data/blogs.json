@@ -1,87 +1,111 @@
 {
-  "generatedAt": "2026-12-09T04:34:23.171Z",
+  "generatedAt": "2026-12-10T08:44:08.627Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-09T04:34:23.171Z"
+      "checkedAt": "2026-12-10T08:44:08.627Z"
     },
     {
       "source": "Microsoft Dynamics 365 Blog",
       "url": "https://www.microsoft.com/en-us/dynamics-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-09T04:34:23.171Z"
+      "checkedAt": "2026-12-10T08:44:08.627Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-09T04:34:23.171Z"
+      "checkedAt": "2026-12-10T08:44:08.627Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-09T04:34:23.171Z"
+      "checkedAt": "2026-12-10T08:44:08.627Z"
     },
     {
       "source": "Microsoft Agent 365 Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=agent-365-blog",
       "itemCount": 16,
-      "checkedAt": "2026-12-09T04:34:23.171Z"
+      "checkedAt": "2026-12-10T08:44:08.627Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-09T04:34:23.171Z"
+      "checkedAt": "2026-12-10T08:44:08.627Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-09T04:34:23.171Z"
+      "checkedAt": "2026-12-10T08:44:08.627Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-09T04:34:23.171Z"
+      "checkedAt": "2026-12-10T08:44:08.627Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-09T04:34:23.171Z"
+      "checkedAt": "2026-12-10T08:44:08.627Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-09T04:34:23.171Z"
+      "checkedAt": "2026-12-10T08:44:08.627Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
-      "itemCount": 5,
-      "checkedAt": "2026-12-09T04:34:23.171Z"
+      "itemCount": 6,
+      "checkedAt": "2026-12-10T08:44:08.627Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 8,
-      "checkedAt": "2026-12-09T04:34:23.171Z"
+      "checkedAt": "2026-12-10T08:44:08.627Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 6,
-      "checkedAt": "2026-12-09T04:34:23.171Z"
+      "checkedAt": "2026-12-10T08:44:08.627Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "Do more in the refreshed OneNote",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-365-insider-blog/do-more-in-the-refreshed-onenote/ba-p/4580408",
+      "description": "OneNote has a refreshed look and new Copilot capabilities to help you capture the information that matters, turn it into useful answers, insights, or organized notes, and move work forward with the power of Office! After a week of meetings,",
+      "categories": [],
+      "source": "Microsoft 365 Insider Blog (Tech Community)",
+      "date": "2026-12-09T21:11:58.000Z"
+    },
+    {
+      "title": "New and improved: MCP apps, msagent CLI, and other powerful agent capabilities in Microsoft Copilot Studio",
+      "link": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/",
+      "description": "Explore what’s new in Copilot Studio, November 2026: MCP apps, agent memory, developer tools, new governance capabilities, and more. The post New and improved: MCP apps, msagent CLI, and other powerful agent capabilities in Microsoft Copilo",
+      "categories": [],
+      "source": "Microsoft Copilot Studio Blog",
+      "date": "2026-12-09T16:00:00.000Z"
+    },
+    {
+      "title": "Delivering the next wave of agentic business processes in Dynamics 365",
+      "link": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/09/delivering-the-next-wave-of-agentic-business-processes-in-dynamics-365/",
+      "description": "Discover the latest Dynamics 365 innovations bringing Copilot, agents, and business context together to help organizations transform business processes across sales, service, finance, and operations. The post Delivering the next wave of age",
+      "categories": [],
+      "source": "Microsoft Dynamics 365 Blog",
+      "date": "2026-12-09T15:00:00.000Z"
+    },
     {
       "title": "What’s new in Dynamics 365 Commerce: Turn changing buying behavior into profitable growth",
       "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/08/whats-new-dynamics-365-commerce/",
@@ -817,6 +841,14 @@
       "date": "2026-10-07T15:30:00.000Z"
     },
     {
+      "title": "Save the Date: Join us October 20 for the OneDrive + Copilot Digital Event",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-onedrive-blog/save-the-date-join-us-october-20-for-the-onedrive-copilot/ba-p/4556814",
+      "description": "Files and photos are at the center of how we work, create, and collaborate. As AI and Copilot transform the way we use content, OneDrive is evolving for this era - helping people get more from their files with Copilot, delivering a faster a",
+      "categories": [],
+      "source": "Microsoft OneDrive Blog (Tech Community)",
+      "date": "2026-10-02T18:49:44.000Z"
+    },
+    {
       "title": "What’s new in Copilot in SharePoint: October 2026",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/what-s-new-in-copilot-in-sharepoint-october-2026/ba-p/4535423",
       "description": "Your monthly roundup of what's new in Copilot in SharePoint. Copilot in SharePoint general availability rollout started on September 30 — read the announcement blog for the full story. But general availability isn't the finish line, and thi",
@@ -895,38 +927,6 @@
       "categories": [],
       "source": "Microsoft Copilot Blog (Tech Community)",
       "date": "2026-09-25T15:15:10.000Z"
-    },
-    {
-      "title": "Evolution of the Copilot pricing model",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/evolution-of-the-copilot-pricing-model/ba-p/4559416",
-      "description": "You need to know what AI is going to cost so you can plan for it and manage it. That’s a fair ask. As AI becomes more agentic, we’re committed to delivering predictable value for everyday AI, while enabling state-of-the-art AI experiences t",
-      "categories": [],
-      "source": "Microsoft Copilot Blog (Tech Community)",
-      "date": "2026-09-25T13:16:51.000Z"
-    },
-    {
-      "title": "Introducing the new Copilot with Home, Code and Autopilot",
-      "link": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/",
-      "description": "We’re reimagining Microsoft Copilot to enable work as it evolves and to help expand what every individual and every organization can accomplish in the flow of human ambition. The post Introducing the new Copilot with Home, Code and Autopilo",
-      "categories": [],
-      "source": "Microsoft 365 Blog",
-      "date": "2026-09-25T12:00:00.000Z"
-    },
-    {
-      "title": "Build where you want, run with confidence: Now Microsoft hosts and manages the code created by Copilot",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-where-you-want-run-with-confidence-now-microsoft-hosts-and-manages-the-code-created-by-copilot/",
-      "description": "Meet Microsoft Copilot Managed Runtime, an enterprise platform that helps teams build and run apps with security, governance, and IT control. The post Build where you want, run with confidence: Now Microsoft hosts and manages the code creat",
-      "categories": [],
-      "source": "Microsoft Copilot Studio Blog",
-      "date": "2026-09-25T12:00:00.000Z"
-    },
-    {
-      "title": "Building the system for AI at work",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/09/23/building-the-system-for-ai-at-work/",
-      "description": "There's no shortage of sound and fury in AI right now. The post Building the system for AI at work appeared first on Microsoft Copilot Blog .",
-      "categories": [],
-      "source": "Microsoft 365 Blog",
-      "date": "2026-09-23T12:00:00.000Z"
     }
   ]
 }
