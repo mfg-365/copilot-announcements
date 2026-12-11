@@ -1,87 +1,111 @@
 {
-  "generatedAt": "2026-12-10T08:44:08.627Z",
+  "generatedAt": "2026-12-11T09:59:42.115Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-10T08:44:08.627Z"
+      "checkedAt": "2026-12-11T09:59:42.115Z"
     },
     {
       "source": "Microsoft Dynamics 365 Blog",
       "url": "https://www.microsoft.com/en-us/dynamics-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-10T08:44:08.627Z"
+      "checkedAt": "2026-12-11T09:59:42.115Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-10T08:44:08.627Z"
+      "checkedAt": "2026-12-11T09:59:42.115Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-10T08:44:08.627Z"
+      "checkedAt": "2026-12-11T09:59:42.115Z"
     },
     {
       "source": "Microsoft Agent 365 Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=agent-365-blog",
       "itemCount": 16,
-      "checkedAt": "2026-12-10T08:44:08.627Z"
+      "checkedAt": "2026-12-11T09:59:42.115Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-10T08:44:08.627Z"
+      "checkedAt": "2026-12-11T09:59:42.115Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-10T08:44:08.627Z"
+      "checkedAt": "2026-12-11T09:59:42.115Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-10T08:44:08.627Z"
+      "checkedAt": "2026-12-11T09:59:42.115Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-10T08:44:08.627Z"
+      "checkedAt": "2026-12-11T09:59:42.115Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-10T08:44:08.627Z"
+      "checkedAt": "2026-12-11T09:59:42.115Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 6,
-      "checkedAt": "2026-12-10T08:44:08.627Z"
+      "checkedAt": "2026-12-11T09:59:42.115Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 8,
-      "checkedAt": "2026-12-10T08:44:08.627Z"
+      "checkedAt": "2026-12-11T09:59:42.115Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 6,
-      "checkedAt": "2026-12-10T08:44:08.627Z"
+      "checkedAt": "2026-12-11T09:59:42.115Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "Microsoft Copilot Connectors Update: November 2026",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344",
+      "description": "Your organization's most important work runs across CRM, IT service management, project tools, research databases and line-of-business systems. Microsoft Copilot Connectors bring that knowledge into Microsoft Copilot, grounded in the conten",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-12-10T20:42:49.000Z"
+    },
+    {
+      "title": "Microsoft named a Leader in the 2026 IDC MarketScape for AI-Enabled Manufacturing ERP",
+      "link": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/10/microsoft-named-a-leader-in-the-2026-idc-marketscape-for-ai-enabled-manufacturing-erp/",
+      "description": "Microsoft is named a Leader in the 2026 IDC MarketScape for AI-Enabled Manufacturing ERP. Explore how Dynamics 365 brings together manufacturing capabilities, Copilot, and agents to support more connected operations. The post Microsoft name",
+      "categories": [],
+      "source": "Microsoft Dynamics 365 Blog",
+      "date": "2026-12-10T17:00:00.000Z"
+    },
+    {
+      "title": "Microsoft Copilot in Dynamics 365 ERP apps now in public preview: Chat with Copilot in the apps you use every day",
+      "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/10/microsoft-copilot-in-dynamics-365-erp-apps-now-in-public-preview-chat-with-copilot-in-the-apps-you-use-every-day/",
+      "description": "Copilot is now in public preview in Dynamics 365 Finance and Supply Chain Management. Discover how users can access live ERP data, ask questions, and take supported actions without leaving their workflow. The post Microsoft Copilot in Dynam",
+      "categories": [],
+      "source": "Microsoft Dynamics 365 Blog",
+      "date": "2026-12-10T16:00:00.000Z"
+    },
     {
       "title": "Do more in the refreshed OneNote",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-365-insider-blog/do-more-in-the-refreshed-onenote/ba-p/4580408",
@@ -903,30 +927,6 @@
       "categories": [],
       "source": "Microsoft Copilot Blog (Tech Community)",
       "date": "2026-09-30T13:00:00.000Z"
-    },
-    {
-      "title": "Change Management Best Practices to Drive Value with Agent Builder",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/change-management-best-practices-to-drive-value-with-agent/ba-p/4559753",
-      "description": "Most organizations start in the same place: licenses are provisioned, a handful of enthusiasts begin experimenting, and excitement around AI is high. Yet for most employees, building and using agents remains largely unexplored. The technolo",
-      "categories": [],
-      "source": "Microsoft Copilot Blog (Tech Community)",
-      "date": "2026-09-28T15:00:00.000Z"
-    },
-    {
-      "title": "SharePoint AI innovations hit GA, powering new Copilot app and agents",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/sharepoint-ai-innovations-hit-ga-powering-new-copilot-app-and/ba-p/4555724",
-      "description": "Today we announced the new Copilot app , bringing together how people assist, delegate, build, and automate work in one experience powered by Work IQ . Because Work IQ grounds these experiences in your work and organizational context, the q",
-      "categories": [],
-      "source": "Microsoft SharePoint Blog (Tech Community)",
-      "date": "2026-09-25T16:15:53.000Z"
-    },
-    {
-      "title": "Measuring the value of Cowork: From AI interactions to completed work",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/measuring-the-value-of-cowork-from-ai-interactions-to-completed/ba-p/4554464",
-      "description": "You have invested in Copilot. Adoption is climbing, prompt volume is up, and your dashboards are full of engagement charts. Yet the question leadership keeps asking is: How do we quantify the value of AI when it helps us across so many kind",
-      "categories": [],
-      "source": "Microsoft Copilot Blog (Tech Community)",
-      "date": "2026-09-25T15:15:10.000Z"
     }
   ]
 }
