@@ -1,87 +1,124 @@
 {
-  "generatedAt": "2026-12-11T09:59:42.115Z",
+  "generatedAt": "2026-12-12T10:25:57.881Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-11T09:59:42.115Z"
+      "checkedAt": "2026-12-12T10:25:57.881Z"
     },
     {
       "source": "Microsoft Dynamics 365 Blog",
       "url": "https://www.microsoft.com/en-us/dynamics-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-11T09:59:42.115Z"
+      "checkedAt": "2026-12-12T10:25:57.881Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-11T09:59:42.115Z"
+      "checkedAt": "2026-12-12T10:25:57.881Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-11T09:59:42.115Z"
+      "checkedAt": "2026-12-12T10:25:57.881Z"
     },
     {
       "source": "Microsoft Agent 365 Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=agent-365-blog",
       "itemCount": 16,
-      "checkedAt": "2026-12-11T09:59:42.115Z"
+      "checkedAt": "2026-12-12T10:25:57.881Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-11T09:59:42.115Z"
+      "checkedAt": "2026-12-12T10:25:57.881Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-11T09:59:42.115Z"
+      "checkedAt": "2026-12-12T10:25:57.881Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-11T09:59:42.115Z"
+      "checkedAt": "2026-12-12T10:25:57.881Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-11T09:59:42.115Z"
+      "checkedAt": "2026-12-12T10:25:57.881Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-11T09:59:42.115Z"
+      "checkedAt": "2026-12-12T10:25:57.881Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 6,
-      "checkedAt": "2026-12-11T09:59:42.115Z"
+      "checkedAt": "2026-12-12T10:25:57.881Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 8,
-      "checkedAt": "2026-12-11T09:59:42.115Z"
+      "checkedAt": "2026-12-12T10:25:57.881Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 6,
-      "checkedAt": "2026-12-11T09:59:42.115Z"
+      "checkedAt": "2026-12-12T10:25:57.881Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "What it takes to get maximum ROI from AI Agents",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-it-takes-to-get-maximum-roi-from-ai-agents/ba-p/4581453",
+      "description": "Enterprise AI discussions used to be about possibilities. Today, they’re about cost, return, governance, and scale. Having recently returned from this year’s PPCC and Ignite I can say the energy among customers was extraordinary. I think th",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-12-11T18:49:49.000Z"
+    },
+    {
+      "title": "Every business needs AI FinOps. Here’s what to look for.",
+      "link": "https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/",
+      "description": "Subscriptions are easy to budget for. Agents doing multi-step work aren't—and that's the spend leaders need new tools to manage. The post Every business needs AI FinOps. Here’s what to look for. appeared first on Microsoft Copilot Blog .",
+      "categories": [
+        "Agents",
+        "Copilot Cowork"
+      ],
+      "source": "Microsoft 365 Blog",
+      "date": "2026-12-11T18:45:59.000Z"
+    },
+    {
+      "title": "Turn quality insights into growth with coaching and development in the Quality Evaluation Agent",
+      "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/11/quality-evaluation-agent-coaching-development/",
+      "description": "Learn how the Quality Evaluation Agent in Dynamics 365 Contact Center turns quality insights into coaching and development opportunities. The post Turn quality insights into growth with coaching and development in the Quality Evaluation Age",
+      "categories": [
+        "AI"
+      ],
+      "source": "Microsoft Dynamics 365 Blog",
+      "date": "2026-12-11T16:30:00.000Z"
+    },
+    {
+      "title": "No system left behind: bring your on-premises knowledge into Microsoft Copilot",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/no-system-left-behind-bring-your-on-premises-knowledge-into/ba-p/4579444",
+      "description": "AI is only as useful as the knowledge it can reach. In many large organizations, a good share of that knowledge never moved to the cloud. Engineering teams keep product documentation in a self-hosted Confluence wiki. Finance, quality and le",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-12-11T16:28:04.000Z"
+    },
     {
       "title": "Microsoft Copilot Connectors Update: November 2026",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344",
@@ -895,38 +932,6 @@
       "categories": [],
       "source": "Microsoft Copilot Blog (Tech Community)",
       "date": "2026-09-30T23:28:22.000Z"
-    },
-    {
-      "title": "What's new in Agent 365 - September 2026",
-      "link": "https://techcommunity.microsoft.com/t5/agent-365-blog/what-s-new-in-agent-365-september-2026/ba-p/4560803",
-      "description": "Since launching Agent 365 in May 2026, nearly 50 million agents have been registered across tens of thousands of organizations. As agent adoption accelerates, IT and security teams are looking beyond simple visibility and governance to a ne",
-      "categories": [],
-      "source": "Microsoft Agent 365 Blog (Tech Community)",
-      "date": "2026-09-30T16:00:00.000Z"
-    },
-    {
-      "title": "Help your customers get answers and support with Teams Phone Agent",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/help-your-customers-get-answers-and-support-with-teams-phone/ba-p/4560840",
-      "description": "Your customers are your number one priority, and you want to be there whenever they call. But customer needs don’t follow a schedule. Questions and appointment changes can come during your busiest periods or after hours, and customers still",
-      "categories": [],
-      "source": "Microsoft Teams Blog (Tech Community)",
-      "date": "2026-09-30T15:38:55.000Z"
-    },
-    {
-      "title": "What’s New in Microsoft Copilot | September 2026",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-s-new-in-microsoft-copilot-september-2026/ba-p/4559107",
-      "description": "Welcome to the September 2026 edition of What's New in Microsoft Copilot! Every month, we highlight new features and enhancements to keep Microsoft 365 customers up to date with Copilot features that help your users be more productive and e",
-      "categories": [],
-      "source": "Microsoft Copilot Blog (Tech Community)",
-      "date": "2026-09-30T15:30:00.000Z"
-    },
-    {
-      "title": "Introducing the plugin registry - one place to discover and govern plugins for Microsoft Copilot",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/introducing-the-plugin-registry-one-place-to-discover-and-govern/ba-p/4559682",
-      "description": "On September 25, we introduced the new Microsoft Copilot to connect the tools people rely on with the next generation of capabilities they’ll need to build, customize and scale AI across work. Agents in Copilot already help you work with yo",
-      "categories": [],
-      "source": "Microsoft Copilot Blog (Tech Community)",
-      "date": "2026-09-30T13:00:00.000Z"
     }
   ]
 }
