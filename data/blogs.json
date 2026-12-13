@@ -1,83 +1,83 @@
 {
-  "generatedAt": "2026-12-12T10:25:57.881Z",
+  "generatedAt": "2026-12-13T08:23:51.933Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-12T10:25:57.881Z"
+      "checkedAt": "2026-12-13T08:23:51.933Z"
     },
     {
       "source": "Microsoft Dynamics 365 Blog",
       "url": "https://www.microsoft.com/en-us/dynamics-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-12T10:25:57.881Z"
+      "checkedAt": "2026-12-13T08:23:51.933Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-12T10:25:57.881Z"
+      "checkedAt": "2026-12-13T08:23:51.933Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-12T10:25:57.881Z"
+      "checkedAt": "2026-12-13T08:23:51.933Z"
     },
     {
       "source": "Microsoft Agent 365 Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=agent-365-blog",
       "itemCount": 16,
-      "checkedAt": "2026-12-12T10:25:57.881Z"
+      "checkedAt": "2026-12-13T08:23:51.933Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-12T10:25:57.881Z"
+      "checkedAt": "2026-12-13T08:23:51.933Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-12T10:25:57.881Z"
+      "checkedAt": "2026-12-13T08:23:51.933Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-12T10:25:57.881Z"
+      "checkedAt": "2026-12-13T08:23:51.933Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-12T10:25:57.881Z"
+      "checkedAt": "2026-12-13T08:23:51.933Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-12T10:25:57.881Z"
+      "checkedAt": "2026-12-13T08:23:51.933Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 6,
-      "checkedAt": "2026-12-12T10:25:57.881Z"
+      "checkedAt": "2026-12-13T08:23:51.933Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 8,
-      "checkedAt": "2026-12-12T10:25:57.881Z"
+      "checkedAt": "2026-12-13T08:23:51.933Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 6,
-      "checkedAt": "2026-12-12T10:25:57.881Z"
+      "checkedAt": "2026-12-13T08:23:51.933Z"
     }
   ],
   "count": 100,
@@ -910,6 +910,14 @@
       "date": "2026-10-02T18:49:44.000Z"
     },
     {
+      "title": "Help your customers get answers and support with Teams Phone Agent",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/help-your-customers-get-answers-and-support-with-teams-phone/ba-p/4560840",
+      "description": "Your customers are your number one priority, and you want to be there whenever they call. But customer needs don’t follow a schedule. Questions and appointment changes can come during your busiest periods or after hours, and customers still",
+      "categories": [],
+      "source": "Microsoft Teams Blog (Tech Community)",
+      "date": "2026-10-01T21:50:26.000Z"
+    },
+    {
       "title": "What’s new in Copilot in SharePoint: October 2026",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/what-s-new-in-copilot-in-sharepoint-october-2026/ba-p/4535423",
       "description": "Your monthly roundup of what's new in Copilot in SharePoint. Copilot in SharePoint general availability rollout started on September 30 — read the announcement blog for the full story. But general availability isn't the finish line, and thi",
@@ -924,14 +932,6 @@
       "categories": [],
       "source": "Microsoft Copilot Studio Blog",
       "date": "2026-10-01T15:30:00.000Z"
-    },
-    {
-      "title": "Available today: OpenAI's GPT-6.1 Sol and Claude Sonnet 5.5 in Microsoft Copilot",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-1-sol-and-claude-sonnet-5-5-in/ba-p/4560801",
-      "description": "Earlier this month, Anthropic's Claude Opus 5.5 and OpenAI's GPT-6 Sol joined model choice in Microsoft Copilot . Now, we're continuing to expand that choice by bringing GPT-6.1 Sol and Claude Sonnet 5.5 to Microsoft Copilot, giving users m",
-      "categories": [],
-      "source": "Microsoft Copilot Blog (Tech Community)",
-      "date": "2026-09-30T23:28:22.000Z"
     }
   ]
 }
