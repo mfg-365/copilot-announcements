@@ -2,14 +2,17 @@
 // Paste the share URL of the Copilot Announcements deck below.
 // Leave it empty to keep the card as a non-clickable label.
 window.DECK_LINKS = {
-  announcements: "https://livesend.microsoft.com/i/QA50DnJHqqsstg2J6mhGcltXSOtXZ6OxxwO___N5Y3weRsYallCBFcWy0mYQw8i7___nKzixGtQ7vYGRLpQD8PbbzQ9R27bC5mmZX4T04GG1mF6XpoZ___fvwMFX___MPLUSSIGNuR3XfKz"
+  announcements: "https://livesend.microsoft.com/i/QA50DnJHqqsstg2J6mhGcltXSOtXZ6OxxwO___N5Y3weRsYallCBFcWy0mYQw8i7___nKzixGtQ7vYGRLpQD8PbbzQ9R27bC5mmZX4T04GG1mF6XpoZ___fvwMFX___MPLUSSIGNuR3XfKz",
+  // Keep this URL unchanged when `announcements` moves to the new deck.
+  announcementsOriginal: "https://livesend.microsoft.com/i/QA50DnJHqqsstg2J6mhGcltXSOtXZ6OxxwO___N5Y3weRsYallCBFcWy0mYQw8i7___nKzixGtQ7vYGRLpQD8PbbzQ9R27bC5mmZX4T04GG1mF6XpoZ___fvwMFX___MPLUSSIGNuR3XfKz"
 };
 
 // Date the source deck itself was last updated. Shown on the deck callout blocks
 // so readers know how current the downloadable PowerPoint is. Update this
 // whenever a new version of the deck is published.
 window.DECK_UPDATED = {
-  announcements: "2026-11-11"
+  announcements: "2026-11-11",
+  announcementsOriginal: "2026-11-11"
 };
 
 function formatDeckDate(iso) {
@@ -29,6 +32,11 @@ function formatDeckDate(iso) {
   let enabled = 0;
   document.querySelectorAll(".deck-card").forEach((card) => {
     const url = links[card.dataset.deck];
+    const compareUrl = links[card.dataset.hideWhenSameAs];
+    if (url && compareUrl && url === compareUrl) {
+      card.hidden = true;
+      return;
+    }
     if (url) {
       const a = document.createElement("a");
       a.href = url;
@@ -37,6 +45,7 @@ function formatDeckDate(iso) {
       a.className = "deck-card enabled";
       a.innerHTML = card.innerHTML;
       a.dataset.deck = card.dataset.deck;
+      a.hidden = false;
       card.replaceWith(a);
       enabled++;
     }

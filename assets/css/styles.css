@@ -222,6 +222,7 @@ a.driver-card:hover{text-decoration:none}
 .link-card strong,.deck-card strong{color:var(--ink);font-size:.98rem}
 .link-card span,.deck-card span{color:var(--muted);font-size:.82rem}
 .deck-card{border-left:4px solid var(--teal)}
+.deck-card[hidden]{display:none}
 .deck-card.disabled{opacity:.85;cursor:default}
 .deck-card.enabled{cursor:pointer}
 .deck-card.enabled:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(26,33,80,.14)}
@@ -447,6 +448,27 @@ a.driver-card:hover{text-decoration:none}
 }
 
 /* Spotlight: featured launch banner (config: window.SPOTLIGHT in decks.config.js) */
+.home-video{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(210px,.55fr);overflow:hidden;
+  margin-top:1.6rem;background:linear-gradient(125deg,#101A46 0%,#17275D 56%,#243D77 100%);
+  color:#fff;border-radius:var(--radius);box-shadow:0 14px 40px rgba(10,17,48,.25)}
+.home-video-copy{padding:clamp(1.4rem,3.5vw,2.2rem)}
+.home-video-kicker{display:inline-flex;align-items:center;gap:.5rem;font-size:.74rem;font-weight:700;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:.55rem}
+.home-video-kicker i{width:8px;height:8px;border-radius:50%;background:var(--teal);
+  box-shadow:0 0 0 4px rgba(18,184,166,.22)}
+.home-video h2{color:#fff;font-size:clamp(1.5rem,3.2vw,2.15rem);line-height:1.15;margin-bottom:.5rem}
+.home-video p{color:#C9D2F0;font-size:1rem;line-height:1.55;max-width:76ch}
+.home-video-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.25rem}
+.home-video-actions .btn{display:inline-flex;align-items:center;text-decoration:none}
+.home-video-art{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.65rem;
+  min-height:230px;background:radial-gradient(circle at 30% 30%,rgba(18,184,166,.7),transparent 38%),
+  radial-gradient(circle at 75% 30%,rgba(124,92,252,.8),transparent 45%),
+  radial-gradient(circle at 65% 85%,rgba(227,69,142,.58),transparent 42%),#111B45}
+.home-video-art::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,26,70,.85),transparent 55%)}
+.home-video-play{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:92px;height:92px;
+  border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.35);
+  backdrop-filter:blur(8px);color:#fff;font-size:2rem;padding-left:.25rem;box-shadow:0 18px 40px rgba(0,0,0,.24)}
+.home-video-art small{position:relative;z-index:1;color:#E3E8FA;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
 .spotlight{position:relative;overflow:hidden;margin-top:1.6rem;background:var(--navy);color:#fff;
   border-radius:var(--radius);padding:clamp(1.4rem,3.5vw,2.2rem);box-shadow:0 14px 40px rgba(10,17,48,.28)}
 .spotlight::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--grad)}
@@ -478,7 +500,11 @@ a.driver-card:hover{text-decoration:none}
 .sp-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
 .sp-actions .btn{display:inline-flex;align-items:center;text-decoration:none}
 .sp-actions .btn:hover{text-decoration:none}
-@media(max-width:820px){.sp-pillars{grid-template-columns:1fr}}
+@media(max-width:820px){
+  .home-video{grid-template-columns:1fr}.home-video-art{min-height:180px;order:-1}
+  .home-video-art::before{background:linear-gradient(180deg,transparent 45%,rgba(16,26,70,.85))}
+  .sp-pillars{grid-template-columns:1fr}
+}
 
 /* Featured (pinned) card at the top of the Copilot Blogs tab */
 .blog-card.is-featured{position:relative;border:2px solid transparent;

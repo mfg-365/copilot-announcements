@@ -845,8 +845,36 @@ function downloadEventCalendar(id) {
   URL.revokeObjectURL(url);
 }
 
+function renderHomeEventHighlight() {
+  const wrap = document.getElementById("homeEventHighlight");
+  if (!wrap || !eventData) return;
+  const event = (eventData.events || []).find((item) =>
+    item.title === "Ignite Unwrapped" && item.recordingUrl
+  );
+  if (!event) {
+    wrap.hidden = true;
+    return;
+  }
+  wrap.innerHTML = `
+    <div class="home-video-copy">
+      <span class="home-video-kicker"><i></i>Featured on demand</span>
+      <h2>Ignite Unwrapped: Your Year-End Wish List, Delivered</h2>
+      <p>Watch the one-hour recap of the Microsoft Ignite announcements that matter most for organizational AI plans across Copilot, agents, Power Platform, and Dynamics 365.</p>
+      <div class="home-video-actions">
+        <a class="btn btn-primary" href="${esc(event.recordingUrl)}" target="_blank" rel="noopener">&#9654;&nbsp; Watch the recap</a>
+        <button class="btn btn-ghost" type="button" data-home-events>Explore all events</button>
+      </div>
+    </div>
+    <div class="home-video-art" aria-hidden="true">
+      <span class="home-video-play">&#9654;</span>
+      <small>60-minute recap</small>
+    </div>`;
+  wrap.querySelector("[data-home-events]").addEventListener("click", () => activate("events"));
+  wrap.hidden = false;
+}
+
 async function loadEvents() {
-  if (eventData) { renderEvents(); return; }
+  if (eventData) { renderEvents(); renderHomeEventHighlight(); return; }
   if (eventLoading) return eventLoading;
   eventLoading = (async () => {
     try {
@@ -863,6 +891,7 @@ async function loadEvents() {
         ? "Event catalog refreshed " + updated.toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" })
         : "";
       renderEvents();
+      renderHomeEventHighlight();
     } catch {
       document.getElementById("eventFeatured").hidden = true;
       document.getElementById("eventUpcomingSection").hidden = true;
