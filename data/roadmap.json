@@ -1,12 +1,114 @@
 {
-  "generatedAt": "2026-12-14T08:55:14.480Z",
+  "generatedAt": "2026-12-15T14:54:44.184Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
-  "totalCopilotFeatures": 900,
+  "totalCopilotFeatures": 903,
   "counts": {
-    "inDevelopment": 173,
-    "rollingOut": 27
+    "inDevelopment": 174,
+    "rollingOut": 26
   },
   "items": [
+    {
+      "id": 583088,
+      "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
+      "description": "AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi-turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.",
+      "status": "In development",
+      "products": [
+        "SharePoint",
+        "SharePoint Syntex",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "February CY2027",
+      "preview": "",
+      "modified": "2026-12-15T00:07:57",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583088"
+    },
+    {
+      "id": 582729,
+      "title": "Microsoft Copilot (Microsoft 365): Choose the AI model and reasoning effort in SharePoint and OneDrive",
+      "description": "Users whose organization has enabled Copilot Credits can choose which AI model Copilot in SharePoint and OneDrive uses, and set how much reasoning effort it applies, from Light to Max. Auto remains the default and is included with Microsoft 365 Copilot; choosing a specific model uses Copilot Credits for that chat. Admins control which model providers are available in their organization.",
+      "status": "In development",
+      "products": [
+        "OneDrive",
+        "SharePoint",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-15T00:07:57",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582729"
+    },
+    {
+      "id": 579900,
+      "title": "Microsoft Copilot (Microsoft 365): Create and Update CRM records from Sales Agent",
+      "description": "Sellers can keep CRM up to date while working in Sales Agent. Using natural-language requests, they can create new CRM records, update existing information, and delete records that are no longer needed, without switching away from the conversation to maintain data in a separate application. This helps sellers capture new information and reflect changes as their customer relationships and deals progress. Public preview is planned for mid-December 2026 for Dynamics 365 Sales customers. Record creation, updates, and deletion are off by default and must be explicitly enabled by an administrator for the environment. Actions respect the seller's existing CRM permissions.",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "June CY2027",
+      "preview": "January CY2027",
+      "modified": "2026-12-15T00:07:57",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579900"
+    },
+    {
+      "id": 570469,
+      "title": "Microsoft Copilot (Microsoft M365): Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files",
+      "description": "Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files is user's working files — such as scanned contracts in Word, text from tables, text from images — content that was previously difficult to search and find.",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-15T00:07:57",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570469"
+    },
+    {
+      "id": 577548,
+      "title": "Microsoft Copilot (Microsoft 365): Agent 365 Business Analytics experience",
+      "description": "Agent 365 Business Analytics brings AI spend, usage, and value together in one place, helping leaders understand where AI investment is going, what value it’s delivering, and where to invest next. Explore cost across services, models, agents, and users, understand the business use cases AI supports and the value it creates, and forecast future spend to make more informed investment decisions.",
+      "status": "In development",
+      "products": [
+        "Microsoft Viva",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "January CY2027",
+      "preview": "November CY2026",
+      "modified": "2026-12-14T17:59:32",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577548"
+    },
     {
       "id": 580459,
       "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
@@ -2757,25 +2859,6 @@
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=565216"
     },
     {
-      "id": 570469,
-      "title": "Microsoft Copilot (Microsoft M365): Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files",
-      "description": "Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files is user's working files — such as scanned contracts in Word, text from tables, text from images — content that was previously difficult to search and find.",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "December CY2026",
-      "preview": "",
-      "modified": "2026-11-17T00:31:56",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570469"
-    },
-    {
       "id": 579980,
       "title": "Dynamics 365 Business Central: Copilot and agents - Fill forms faster with Autofill - Auto paste",
       "description": "Save time entering information into Business Central with Auto paste. Building on Autofill, Auto paste uses AI to identify relevant information from text or HTML copied to your clipboard and map it to the appropriate fields on a Business Central page. Benefits Reduce manual data entry when bringing information from external sources into Business Central. Populate multiple relevant fields from copied content instead of copying and pasting individual values. Extend AI-assisted data entry to more everyday Business Central workflows.",
@@ -3128,28 +3211,6 @@
       "preview": "",
       "modified": "2026-11-06T23:04:41",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577743"
-    },
-    {
-      "id": 567886,
-      "title": "Planner: AI-generated Status Reports in Planner Agent",
-      "description": "AI-powered Status Report in Planner Agent turns your plan data into a polished, stakeholder-ready update in minutes. Just ask Planner Agent for a status report and it pulls your task data and transforms it into a clear narrative covering overall status, progress, risks, and what's next. You can easily customize the report to your needs by specifying the audience, tone, length, and sections you want.",
-      "status": "Rolling out",
-      "products": [
-        "Planner",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Desktop",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "October CY2026",
-      "preview": "August CY2026",
-      "modified": "2026-11-06T23:04:41",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=567886"
     },
     {
       "id": 564804,
@@ -4059,65 +4120,6 @@
       "preview": "October CY2026",
       "modified": "2026-10-26T23:15:50",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576708"
-    },
-    {
-      "id": 562648,
-      "title": "Microsoft Viva: Copilot Analytics - Identifiable Export metrics in the Copilot Dashboard",
-      "description": "This enables users to export Identifiable row-level Copilot metrics from the Copilot Dashboard for reporting and deeper analysis. This capability can be tuned On by Admins in a tenant.",
-      "status": "In development",
-      "products": [
-        "Microsoft Viva"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Targeted Release"
-      ],
-      "availability": "November CY2026",
-      "preview": "",
-      "modified": "2026-10-26T23:15:50",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=562648"
-    },
-    {
-      "id": 578069,
-      "title": "Dynamics 365 Contact Center: IVR capabilities - Equip voice agents with custom voice",
-      "description": "Secure a voice talent that will represent the voice of your brand. After obtaining explicit consent , gaining Limited Access approval through Microsoft's Responsible AI practices, and building a custom voice model , it's time to integrate with Dynamics 365 Contact Center. In the Copilot Service admin center, create a connection between Dynamics 365 and Azure. Navigate to Channels > Custom AI Voices > Connect custom voice . You'll be prompted through a series of cascading dropdown boxes to select the speech resource and custom voice model to connect with. After the connection is established, you can create a voice channel for self-service and use the custom voice, like any portfolio voice. Business Value: Brand identity extends beyond visuals like logo, color, and typography, into voice. Custom neural voice enables enterprises to create a distinctive, natural sounding synthetic voice for contact centers. By training on approved human speech samples, organizations can deliver a natural sounding, one-of-a-kind brand voice that preserves brand continuity, strengthens customer recognition, and elevates voice-based experiences across AI-powered agents and telephony interactions. Enabled for: Enabled by admins/makers/marketers for end users",
-      "status": "In development",
-      "products": [
-        "Dynamics 365 Contact Center"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "November CY2026",
-      "preview": "October CY2026",
-      "modified": "2026-10-23T22:46:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=578069"
-    },
-    {
-      "id": 577878,
-      "title": "Dynamics 365 Business Central: Payables Agent - Agent can process vendor credit notes",
-      "description": "Payables Agent can recognize a vendor credit note and produce a purchase credit memo and applies to the original invoice, using the same draft and task experience as invoices. Note: It does not have Return Order matching functionality.",
-      "status": "In development",
-      "products": [
-        "Dynamics 365 Business Central"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "November CY2026",
-      "preview": "",
-      "modified": "2026-10-23T21:59:27",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577878"
     }
   ]
 }
