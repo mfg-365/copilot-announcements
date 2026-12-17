@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:18:18.507Z",
+  "generatedAt": "2026-12-17T23:22:25.823Z",
   "count": 12,
   "currentEdition": "2026-12",
   "editions": [
@@ -12,14 +12,30 @@
       "title": "December 2026 Copilot Update",
       "intro": "A customer-ready roundup of the most important Microsoft Copilot news, practical ideas and upcoming capabilities from December 2026.",
       "feature": {
-        "title": "Your Workbook, Your Call: Review, Filter, and Undo",
-        "summary": "Workbooks change constantly. A teammate updates a forecast. Copilot restructures a sheet. A formula gets fixed, then fixed again. When you come back to work, you need to understand what changed and feel confident deciding what stays. Excel",
-        "link": "https://techcommunity.microsoft.com/t5/excel-blog/your-workbook-your-call-review-filter-and-undo/ba-p/4573869",
-        "date": "2026-12-17T00:47:28.000Z",
-        "label": "Excel Blog (Tech Community)",
+        "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
+        "summary": "Different work calls for different models. That's why we bring frontier models from multiple providers into Microsoft Copilot, so you can choose the right one for each task and switch as the work changes. Today, we're adding OpenAI's GPT-6.",
+        "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376",
+        "date": "2026-12-17T22:24:10.000Z",
+        "label": "Microsoft Copilot Blog (Tech Community)",
         "kind": "blog"
       },
       "stories": [
+        {
+          "title": "Now available: Work IQ context enhancements for agents",
+          "summary": "Work IQ helps Copilot and agents understand your work through three foundational capabilities: context, memory and skills. It already finds the right content for your question, but files aren’t written for AI. A single document can hold sca",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052",
+          "date": "2026-12-17T17:00:00.000Z",
+          "label": "Microsoft Copilot Blog (Tech Community)",
+          "kind": "blog"
+        },
+        {
+          "title": "Your Workbook, Your Call: Review, Filter, and Undo",
+          "summary": "Workbooks change constantly. A teammate updates a forecast. Copilot restructures a sheet. A formula gets fixed, then fixed again. When you come back to work, you need to understand what changed and feel confident deciding what stays. Excel",
+          "link": "https://techcommunity.microsoft.com/t5/excel-blog/your-workbook-your-call-review-filter-and-undo/ba-p/4573869",
+          "date": "2026-12-17T00:47:28.000Z",
+          "label": "Excel Blog (Tech Community)",
+          "kind": "blog"
+        },
         {
           "title": "The Expense Agent in Dynamics 365 Business Central is now generally available",
           "summary": "The Expense Agent in Microsoft Dynamics 365 Business Central is now generally available, bringing AI-powered automation to expense reporting. It helps businesses simplify expense management, reduce manual work, and streamline everyday finan",
@@ -27,7 +43,9 @@
           "date": "2026-12-16T17:09:31.000Z",
           "label": "Microsoft Dynamics 365 Blog",
           "kind": "blog"
-        },
+        }
+      ],
+      "reads": [
         {
           "title": "How Microsoft Agent 365 brings third-party agents into view",
           "summary": "Managing, governing, and securing agents starts with seeing which agents are running and what they do. Microsoft Agent 365, the observability platform for AI, gives IT and security a shared view across Microsoft and third-party agents. Supp",
@@ -43,9 +61,7 @@
           "date": "2026-12-16T16:15:22.000Z",
           "label": "Microsoft Copilot Blog (Tech Community)",
           "kind": "blog"
-        }
-      ],
-      "reads": [
+        },
         {
           "title": "Science Spotlight: AI Models Keep Getting Smarter. Are Your Benchmarks Keeping Up?",
           "summary": "Welcome to the first post in Science Spotlight, a new series featuring cutting-edge AI research from the applied science team behind OneDrive and SharePoint. In each post, we'll take you behind the science that goes into our products, inclu",
@@ -59,22 +75,6 @@
           "summary": "No single model is best at everything. That's why Copilot brings models from multiple providers into one governed experience, so you can pick the model that fits the task and switch when another fits better. Today we're adding more choices.",
           "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112",
           "date": "2026-12-15T20:07:50.000Z",
-          "label": "Microsoft Copilot Blog (Tech Community)",
-          "kind": "blog"
-        },
-        {
-          "title": "Your plugins, available across all apps",
-          "summary": "A customer renewal touches finance, sales, legal, and a business lead. Plugins keep the work connected at each handoff, so nothing is lost or rebuilt along the way. Today, the Microsoft plugin registry is generally available in Word and Exc",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/your-plugins-available-across-all-apps/ba-p/4582076",
-          "date": "2026-12-15T19:20:52.000Z",
-          "label": "Microsoft Copilot Blog (Tech Community)",
-          "kind": "blog"
-        },
-        {
-          "title": "What it takes to get maximum ROI from AI Agents",
-          "summary": "Enterprise AI discussions used to be about possibilities. Today, they’re about cost, return, governance, and scale. Having recently returned from this year’s PPCC and Ignite I can say the energy among customers was extraordinary. I think th",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-it-takes-to-get-maximum-roi-from-ai-agents/ba-p/4581453",
-          "date": "2026-12-11T18:49:49.000Z",
           "label": "Microsoft Copilot Blog (Tech Community)",
           "kind": "blog"
         }

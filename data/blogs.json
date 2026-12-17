@@ -1,87 +1,103 @@
 {
-  "generatedAt": "2026-12-17T01:18:18.460Z",
+  "generatedAt": "2026-12-17T23:22:25.774Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-17T01:18:18.460Z"
+      "checkedAt": "2026-12-17T23:22:25.774Z"
     },
     {
       "source": "Microsoft Dynamics 365 Blog",
       "url": "https://www.microsoft.com/en-us/dynamics-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-17T01:18:18.460Z"
+      "checkedAt": "2026-12-17T23:22:25.774Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-17T01:18:18.460Z"
+      "checkedAt": "2026-12-17T23:22:25.774Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-17T01:18:18.460Z"
+      "checkedAt": "2026-12-17T23:22:25.774Z"
     },
     {
       "source": "Microsoft Agent 365 Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=agent-365-blog",
       "itemCount": 17,
-      "checkedAt": "2026-12-17T01:18:18.460Z"
+      "checkedAt": "2026-12-17T23:22:25.774Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-17T01:18:18.460Z"
+      "checkedAt": "2026-12-17T23:22:25.774Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-17T01:18:18.460Z"
+      "checkedAt": "2026-12-17T23:22:25.774Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-17T01:18:18.460Z"
+      "checkedAt": "2026-12-17T23:22:25.774Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 13,
-      "checkedAt": "2026-12-17T01:18:18.460Z"
+      "checkedAt": "2026-12-17T23:22:25.774Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-17T01:18:18.460Z"
+      "checkedAt": "2026-12-17T23:22:25.774Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 6,
-      "checkedAt": "2026-12-17T01:18:18.460Z"
+      "checkedAt": "2026-12-17T23:22:25.774Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 8,
-      "checkedAt": "2026-12-17T01:18:18.460Z"
+      "checkedAt": "2026-12-17T23:22:25.774Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 6,
-      "checkedAt": "2026-12-17T01:18:18.460Z"
+      "checkedAt": "2026-12-17T23:22:25.774Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376",
+      "description": "Different work calls for different models. That's why we bring frontier models from multiple providers into Microsoft Copilot, so you can choose the right one for each task and switch as the work changes. Today, we're adding OpenAI's GPT-6.",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-12-17T22:24:10.000Z"
+    },
+    {
+      "title": "Now available: Work IQ context enhancements for agents",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/ba-p/4583052",
+      "description": "Work IQ helps Copilot and agents understand your work through three foundational capabilities: context, memory and skills. It already finds the right content for your question, but files aren’t written for AI. A single document can hold sca",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-12-17T17:00:00.000Z"
+    },
     {
       "title": "Your Workbook, Your Call: Review, Filter, and Undo",
       "link": "https://techcommunity.microsoft.com/t5/excel-blog/your-workbook-your-call-review-filter-and-undo/ba-p/4573869",
@@ -671,6 +687,14 @@
       "date": "2026-11-04T16:30:00.000Z"
     },
     {
+      "title": "Are bigger agents better? How to design agents that scale",
+      "link": "https://techcommunity.microsoft.com/t5/copilot-studio-blog/are-bigger-agents-better-how-to-design-agents-that-scale/ba-p/4559073",
+      "description": "Editors' note: The GitHub Copilot harness is now the Microsoft Copilot harness. Learn more . There is a moment every maker hits. An agent works, so you add another tool. Then another knowledge source. Then instructions for an exception that",
+      "categories": [],
+      "source": "Copilot Studio Blog (Tech Community)",
+      "date": "2026-11-03T20:14:15.000Z"
+    },
+    {
       "title": "White paper: Choosing between the GitHub Copilot and Standard harnesses in Copilot Studio",
       "link": "https://techcommunity.microsoft.com/t5/copilot-studio-blog/white-paper-choosing-between-the-github-copilot-and-standard/ba-p/4552385",
       "description": "Editors' note: The GitHub Copilot harness is now the Microsoft Copilot harness. Learn more . The Standard harness and GitHub Copilot harness are two authoring and runtime options within Microsoft Copilot Studio. A harness is the operating l",
@@ -910,30 +934,6 @@
       "categories": [],
       "source": "Microsoft Copilot Blog (Tech Community)",
       "date": "2026-10-13T15:01:57.000Z"
-    },
-    {
-      "title": "Beyond Analysis: Copilot Gets to Work in Excel",
-      "link": "https://techcommunity.microsoft.com/t5/excel-blog/beyond-analysis-copilot-gets-to-work-in-excel/ba-p/4517581",
-      "description": "Excel has always been where work gets done. The best outcomes in Excel rarely come from a single analysis. They come from bringing in the right data, preparing it with confidence, applying the processes you trust, and turning the result int",
-      "categories": [],
-      "source": "Excel Blog (Tech Community)",
-      "date": "2026-10-12T15:00:00.000Z"
-    },
-    {
-      "title": "What's New in Notebooks | October 2026",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-s-new-in-notebooks-october-2026/ba-p/4559105",
-      "description": "Copilot Notebooks is an AI-powered workspace for a project or topic to help individuals and teams move work forward. It brings your Microsoft 365 work context into one workspace where you can collect references, ask questions grounded in yo",
-      "categories": [],
-      "source": "Microsoft Copilot Blog (Tech Community)",
-      "date": "2026-10-09T20:09:25.000Z"
-    },
-    {
-      "title": "Introducing Office in the new Microsoft Copilot app",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/introducing-office-in-the-new-microsoft-copilot-app/ba-p/4561230",
-      "description": "Microsoft Office has defined productivity for the PC era, driving the shift from desktop software to cloud computing and collaboration-based work. Now, we’re defining productivity in the AI era with Microsoft Copilot. The Copilot app is whe",
-      "categories": [],
-      "source": "Microsoft Copilot Blog (Tech Community)",
-      "date": "2026-10-09T19:25:48.000Z"
     }
   ]
 }
