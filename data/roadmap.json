@@ -1,12 +1,112 @@
 {
-  "generatedAt": "2026-12-16T09:07:50.397Z",
+  "generatedAt": "2026-12-17T01:18:16.847Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
-  "totalCopilotFeatures": 908,
+  "totalCopilotFeatures": 911,
   "counts": {
     "inDevelopment": 174,
     "rollingOut": 26
   },
   "items": [
+    {
+      "id": 583238,
+      "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
+      "description": "Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they’ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue. This feature is off by default. Admins must enable the new Microsoft Edge policy before users can turn it on. Users who are signed in to Microsoft Edge with an Entra ID account and have an eligible Microsoft 365 Copilot license can then turn on the feature in Microsoft Edge settings or Microsoft 365 Copilot. Browsing data is shared only after the user turns on the feature. Shared browsing data is stored in the organization's Microsoft 365 tenant, handled according to the organization's policies, and isn't used to train AI models. InPrivate and guest browsing are excluded. Users can turn off the feature at any time, which stops sharing and deletes browsing data that was previously shared.",
+      "status": "In development",
+      "products": [
+        "Microsoft Edge",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "February CY2027",
+      "preview": "",
+      "modified": "2026-12-17T00:15:34",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583238"
+    },
+    {
+      "id": 578869,
+      "title": "Work IQ: Memory capabilities expand to agents",
+      "description": "A new Work IQ MCP path, /memory/me/coreMemories, gives authorized agents access to a user’s memory profile. This profile enables agents to provide more personalized and relevant assistance. At launch, it includes Custom Instructions, Saved Memories, relevant work account data, and memories derived from chat history. The memory profile will continue to evolve and improve over time.",
+      "status": "In development",
+      "products": [
+        "Work IQ"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "January CY2027",
+      "preview": "December CY2026",
+      "modified": "2026-12-17T00:01:42",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=578869"
+    },
+    {
+      "id": 579901,
+      "title": "Work IQ: Enterprise profiles in Work IQ",
+      "description": "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences.",
+      "status": "In development",
+      "products": [
+        "Work IQ",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-17T00:01:35",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579901"
+    },
+    {
+      "id": 580466,
+      "title": "Dynamics 365 Finance and Operations cross-app: Access Dynamics 365 ERP apps data in Work IQ",
+      "description": "Using Work IQ, users will be able to use Copilot Chat, Cowork and Agents to retrieve data from the most commonly used finance and operations entities. This will provide governed access to critical ERP data and operations through natural language.",
+      "status": "In development",
+      "products": [
+        "Dynamics 365 Finance and Operations cross-app"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "January CY2027",
+      "preview": "November CY2026",
+      "modified": "2026-12-17T00:01:09",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=580466"
+    },
+    {
+      "id": 581729,
+      "title": "Dynamics 365 Commerce: Enterprise-Grade Infrastructure Readiness for Dynamics 365 Commerce MCP Server",
+      "description": "This feature establishes enterprise platform readiness for Dynamics 365 Commerce MCP Server through two core capabilities: Availability of per-CSU MCP : Each Commerce Scale Unit (CSU) exposes a Commerce MCP endpoint; enabling agent-ready access to the mapped stores/channels. Extensibility pattern for Commerce MCP : Allows you to add** custom tools **so agentic workflows can support business-specific scenarios. This model keeps existing Commerce Engine API callers (storefront, POS, and partner integrations) unchanged, while Commerce Data Exchange continues synchronization with Dynamics 365 F&O HQ. The outcome is a secure, scalable, and operable foundation for enterprise agentic commerce scenarios.",
+      "status": "In development",
+      "products": [
+        "Dynamics 365 Commerce"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "March CY2027",
+      "preview": "January CY2027",
+      "modified": "2026-12-17T00:00:59",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581729"
+    },
     {
       "id": 583100,
       "title": "Microsoft Agent 365: FinOps - Agent value metrics",
@@ -275,26 +375,6 @@
       "preview": "November CY2026",
       "modified": "2026-12-14T17:59:32",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577548"
-    },
-    {
-      "id": 579901,
-      "title": "Work IQ: Enterprise profiles in Work IQ",
-      "description": "We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences.",
-      "status": "In development",
-      "products": [
-        "Work IQ",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "December CY2026",
-      "preview": "",
-      "modified": "2026-12-11T23:02:19",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579901"
     },
     {
       "id": 570869,
@@ -3418,25 +3498,6 @@
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=578910"
     },
     {
-      "id": 578869,
-      "title": "Work IQ: Memory capabilities expand to agents",
-      "description": "A new Work IQ MCP path, /memory/me/coreMemories, gives authorized agents access to a user’s memory profile. This profile enables agents to provide more personalized and relevant assistance. At launch, it includes Custom Instructions, Saved Memories, relevant work account data, and memories derived from chat history. The memory profile will continue to evolve and improve over time.",
-      "status": "In development",
-      "products": [
-        "Work IQ"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "December CY2026",
-      "preview": "",
-      "modified": "2026-11-05T23:59:28",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=578869"
-    },
-    {
       "id": 578868,
       "title": "Microsoft Viva: Insights and Copilot Analytics in GCC and GCC High",
       "description": "We are expanding the availability of Viva Insights and Copilot Analytics capabilities in Microsoft 365 Government Community Cloud (GCC, or GCC-M) and GCC High (GCC-H). Availability differs for a small number of capabilities by cloud, as noted below. • Eligible users will see updated Insights app features and supported Insights Admin Center experiences. • Adoption and Impact experiences will include supported Copilot usage and impact measures, group and app views, trends, and filters. • Analysts will gain access to additional Advanced Analysis reports and queries. Supported users will also have sharing, delegation, and report-publishing capabilities. Cloud-specific differences • GCC only: Adoption by app for Edge and the Microsoft 365 Copilot app. • GCC High: Impact supports scope, organization, and time-period filters, but not license, job-function, or usage-level filters. Creating an analysis excludes Copilot.",
@@ -4060,67 +4121,6 @@
       "preview": "May CY2025",
       "modified": "2026-10-28T23:04:31",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=490738"
-    },
-    {
-      "id": 576272,
-      "title": "Copilot Studio: Computer Use for web browsing on Microsoft Copilot Harness",
-      "description": "Enable Microsoft Copilot Studio agents to browse and interact with websites as a native capability powered by the Microsoft Copilot harness. Using natural-language instructions, agents can navigate web pages, extract information, and download files. Agents can then use that information and those files alongside other tools to complete end-to-end workflows, extending their reach beyond configured knowledge sources and API-based integrations.",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot Studio"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "November CY2026",
-      "modified": "2026-10-28T20:19:16",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576272"
-    },
-    {
-      "id": 577869,
-      "title": "Power Automate: AI-assisted UI Automation repair",
-      "description": "A new agentic debug run feature will be available in the flow designer. The UI automation repair interface launches while the flow is running, validating each selector used in the flow. It then proposes a new selector in case an existing one does not work as expected, after the user captures the respective element for reference.",
-      "status": "In development",
-      "products": [
-        "Power Automate",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "March CY2027",
-      "preview": "July CY2026",
-      "modified": "2026-10-27T23:05:02",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577869"
-    },
-    {
-      "id": 575275,
-      "title": "Microsoft Contact Center Intelligence: Knowledge",
-      "description": "Knowledge sources ground your agent's responses in enterprise data. When you add knowledge sources, agents can use enterprise data from Power Platform, Dynamics 365 data, websites, and external systems. By using knowledge sources, your agents can provide relevant information and insights for your customers. You can incorporate knowledge sources into agents during their initial creation, or add them after the agent is created. Published agents that contain knowledge use the configured knowledge sources to ground the published agent. You can incorporate knowledge at the agent level, in the Knowledge page, or at the topic level, with a generative answers node in an agent topic.",
-      "status": "In development",
-      "products": [
-        "Microsoft Contact Center Intelligence"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "November CY2026",
-      "preview": "October CY2026",
-      "modified": "2026-10-27T23:05:02",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575275"
     }
   ]
 }

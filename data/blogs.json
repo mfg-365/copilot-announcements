@@ -1,87 +1,129 @@
 {
-  "generatedAt": "2026-12-16T09:07:52.189Z",
+  "generatedAt": "2026-12-17T01:18:18.460Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-16T09:07:52.189Z"
+      "checkedAt": "2026-12-17T01:18:18.460Z"
     },
     {
       "source": "Microsoft Dynamics 365 Blog",
       "url": "https://www.microsoft.com/en-us/dynamics-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-16T09:07:52.189Z"
+      "checkedAt": "2026-12-17T01:18:18.460Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-16T09:07:52.189Z"
+      "checkedAt": "2026-12-17T01:18:18.460Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-16T09:07:52.189Z"
+      "checkedAt": "2026-12-17T01:18:18.460Z"
     },
     {
       "source": "Microsoft Agent 365 Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=agent-365-blog",
-      "itemCount": 16,
-      "checkedAt": "2026-12-16T09:07:52.189Z"
+      "itemCount": 17,
+      "checkedAt": "2026-12-17T01:18:18.460Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-16T09:07:52.189Z"
+      "checkedAt": "2026-12-17T01:18:18.460Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-16T09:07:52.189Z"
+      "checkedAt": "2026-12-17T01:18:18.460Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-16T09:07:52.189Z"
+      "checkedAt": "2026-12-17T01:18:18.460Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 13,
-      "checkedAt": "2026-12-16T09:07:52.189Z"
+      "checkedAt": "2026-12-17T01:18:18.460Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-16T09:07:52.189Z"
+      "checkedAt": "2026-12-17T01:18:18.460Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 6,
-      "checkedAt": "2026-12-16T09:07:52.189Z"
+      "checkedAt": "2026-12-17T01:18:18.460Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 8,
-      "checkedAt": "2026-12-16T09:07:52.189Z"
+      "checkedAt": "2026-12-17T01:18:18.460Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 6,
-      "checkedAt": "2026-12-16T09:07:52.189Z"
+      "checkedAt": "2026-12-17T01:18:18.460Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "Your Workbook, Your Call: Review, Filter, and Undo",
+      "link": "https://techcommunity.microsoft.com/t5/excel-blog/your-workbook-your-call-review-filter-and-undo/ba-p/4573869",
+      "description": "Workbooks change constantly. A teammate updates a forecast. Copilot restructures a sheet. A formula gets fixed, then fixed again. When you come back to work, you need to understand what changed and feel confident deciding what stays. Excel ",
+      "categories": [],
+      "source": "Excel Blog (Tech Community)",
+      "date": "2026-12-17T00:47:28.000Z"
+    },
+    {
+      "title": "The Expense Agent in Dynamics 365 Business Central is now generally available",
+      "link": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/16/business-central-expense-agent/",
+      "description": "The Expense Agent in Microsoft Dynamics 365 Business Central is now generally available, bringing AI-powered automation to expense reporting. It helps businesses simplify expense management, reduce manual work, and streamline everyday finan",
+      "categories": [
+        "AI"
+      ],
+      "source": "Microsoft Dynamics 365 Blog",
+      "date": "2026-12-16T17:09:31.000Z"
+    },
+    {
+      "title": "How Microsoft Agent 365 brings third-party agents into view",
+      "link": "https://techcommunity.microsoft.com/t5/agent-365-blog/how-microsoft-agent-365-brings-third-party-agents-into-view/ba-p/4583016",
+      "description": "Managing, governing, and securing agents starts with seeing which agents are running and what they do. Microsoft Agent 365, the observability platform for AI, gives IT and security a shared view across Microsoft and third-party agents. Supp",
+      "categories": [],
+      "source": "Microsoft Agent 365 Blog (Tech Community)",
+      "date": "2026-12-16T17:03:36.000Z"
+    },
+    {
+      "title": "Find the Right People, Expertise, Context, and Decisions with Copilot",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/find-the-right-people-expertise-context-and-decisions-with/ba-p/4582460",
+      "description": "How conversations, meetings, and people information come together in Microsoft Copilot, across the apps your teams already use. Imagine you're back from a week away. Your project is due at the end of the week, and the first question waiting",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-12-16T16:15:22.000Z"
+    },
+    {
+      "title": "Science Spotlight: AI Models Keep Getting Smarter. Are Your Benchmarks Keeping Up?",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/science-spotlight-ai-models-keep-getting-smarter-are-your/ba-p/4581522",
+      "description": "Welcome to the first post in Science Spotlight, a new series featuring cutting-edge AI research from the applied science team behind OneDrive and SharePoint. In each post, we'll take you behind the science that goes into our products, inclu",
+      "categories": [],
+      "source": "Microsoft SharePoint Blog (Tech Community)",
+      "date": "2026-12-16T14:00:00.000Z"
+    },
     {
       "title": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112",
@@ -892,46 +934,6 @@
       "categories": [],
       "source": "Microsoft Copilot Blog (Tech Community)",
       "date": "2026-10-09T19:25:48.000Z"
-    },
-    {
-      "title": "Are bigger agents better? How to design agents that scale",
-      "link": "https://techcommunity.microsoft.com/t5/copilot-studio-blog/are-bigger-agents-better-how-to-design-agents-that-scale/ba-p/4559073",
-      "description": "Editors' note: The GitHub Copilot harness is now the Microsoft Copilot harness. Learn more . There is a moment every maker hits. An agent works, so you add another tool. Then another knowledge source. Then instructions for an exception that",
-      "categories": [],
-      "source": "Copilot Studio Blog (Tech Community)",
-      "date": "2026-10-08T18:18:59.000Z"
-    },
-    {
-      "title": "Bringing CRM into the flow of work and agents into business process for sales and service teams",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/",
-      "description": "The traditional boundaries of business applications are disappearing. For decades, people went to their customer relationship management (CRM) to find customer context, take action, and move work forward. AI is inverting that model. This sh",
-      "categories": [],
-      "source": "Microsoft 365 Blog",
-      "date": "2026-10-08T12:00:00.000Z"
-    },
-    {
-      "title": "New and improved: Build apps, extend agents, and transform business processes in Microsoft Copilot Studio",
-      "link": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-build-apps-extend-agents-and-transform-business-processes-in-microsoft-copilot-studio/",
-      "description": "Discover what's new in Copilot Studio, September 2026: new capabilities that bring apps, workflows, and agents together to transform business processes. The post New and improved: Build apps, extend agents, and transform business processes ",
-      "categories": [],
-      "source": "Microsoft Copilot Studio Blog",
-      "date": "2026-10-07T15:30:00.000Z"
-    },
-    {
-      "title": "Save the Date: Join us October 20 for the OneDrive + Copilot Digital Event",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-onedrive-blog/save-the-date-join-us-october-20-for-the-onedrive-copilot/ba-p/4556814",
-      "description": "Files and photos are at the center of how we work, create, and collaborate. As AI and Copilot transform the way we use content, OneDrive is evolving for this era - helping people get more from their files with Copilot, delivering a faster a",
-      "categories": [],
-      "source": "Microsoft OneDrive Blog (Tech Community)",
-      "date": "2026-10-02T18:49:44.000Z"
-    },
-    {
-      "title": "Help your customers get answers and support with Teams Phone Agent",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/help-your-customers-get-answers-and-support-with-teams-phone/ba-p/4560840",
-      "description": "Your customers are your number one priority, and you want to be there whenever they call. But customer needs don’t follow a schedule. Questions and appointment changes can come during your busiest periods or after hours, and customers still",
-      "categories": [],
-      "source": "Microsoft Teams Blog (Tech Community)",
-      "date": "2026-10-01T21:50:26.000Z"
     }
   ]
 }
