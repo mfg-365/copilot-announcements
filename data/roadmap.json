@@ -1,12 +1,51 @@
 {
-  "generatedAt": "2026-12-17T23:22:24.269Z",
+  "generatedAt": "2026-12-18T23:23:17.435Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
-  "totalCopilotFeatures": 911,
+  "totalCopilotFeatures": 913,
   "counts": {
-    "inDevelopment": 174,
-    "rollingOut": 26
+    "inDevelopment": 176,
+    "rollingOut": 24
   },
   "items": [
+    {
+      "id": 583361,
+      "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
+      "description": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time. When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users continue the same task. This update changes how Copilot conversations are displayed across tabs without changing existing page context capabilities.",
+      "status": "In development",
+      "products": [
+        "Microsoft Edge",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-18T23:15:16",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583361"
+    },
+    {
+      "id": 583236,
+      "title": "Microsoft Power Platform governance and administration: Auto-claim Power Apps Premium licenses for Copilot Managed Runtime app launches",
+      "description": "The auto-claim policy for Power Apps Premium will also assign licenses when users launch apps on Copilot Managed Runtime. This change applies only to organizations that have an auto-claim policy for Power Apps Premium turned on in the Microsoft 365 admin center. When it's on: If the user launching the app has no license and is not covered by a spending policy for Copilot Managed Runtime, the auto-claim policy will assign them a license. Users covered by a spending policy for Copilot Managed Runtime won't be assigned a license, and their app launches will continue to consume Copilot Credits. A setting to also assign available licenses to these users will be available at release. This change applies only to app launches. Building apps on Copilot Managed Runtime isn't affected. The change happens automatically. No admin action is required.",
+      "status": "In development",
+      "products": [
+        "Microsoft Power Platform governance and administration"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "February CY2027",
+      "preview": "",
+      "modified": "2026-12-18T23:15:16",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583236"
+    },
     {
       "id": 583238,
       "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
@@ -3266,27 +3305,6 @@
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571157"
     },
     {
-      "id": 569208,
-      "title": "SharePoint: HTML pages",
-      "description": "Create HTML with Copilot in SharePoint or upload your own HTML from another source. Once stored in the pages library, you can render HTML as a page in SharePoint, make additional edits, and share with your audience. HTML gives you new ways to present your content beautifully alongside our existing ASPX pages.",
-      "status": "Rolling out",
-      "products": [
-        "SharePoint",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Targeted Release"
-      ],
-      "availability": "October CY2026",
-      "preview": "",
-      "modified": "2026-11-11T00:52:46",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569208"
-    },
-    {
       "id": 573294,
       "title": "Microsoft Copilot (Microsoft 365): Enable semantic model in Sales agent",
       "description": "Semantic model helps Sales Agent understand the structure and meaning of an organization’s CRM data. It creates a connected representation of CRM metadata, including tables or objects, fields, descriptions, data types, relationships, views, pick-list values, and glossary terms. Sales Agent can retrieve this context when responding to questions, improving its ability to interpret business language and answer complex questions that span related CRM records. Dynamics 365 admins can enable and turn on semantic model in Power Apps Maker Portal and configure the data coverage and signals that Sales Agent should use. Admins can configure the underlying data, views, metadata and relationships used in the model. For Salesforce customers, the semantic model will be based on existing Sales agent table and glossary configuration in Sales agent settings or Power Apps Maker Portal. In Power Apps Maker Portal, Salesforce admins will can configure additional Salesforce signals to use in semantic model such as relationships and views.",
@@ -3556,31 +3574,6 @@
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570440"
     },
     {
-      "id": 519571,
-      "title": "Microsoft 365 admin center: Usage reports – Microsoft 365 Copilot Connectors",
-      "description": "A new usage report will be available in the Microsoft 365 admin center for Copilot Connectors in Microsoft 365 Copilot, designed to give organizations a detailed view of how connectors are being used within Microsoft 365 Copilot. This report provides insights into overall connector activity, and connector powered response patterns over time, along with detailed user-level connectors adoption data. With these analytics, admins can monitor adoption, identify usage patterns, and optimize Copilot experiences to drive greater value across their organization. #copilotcontrolsystem",
-      "status": "Rolling out",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)",
-        "Microsoft 365 admin center"
-      ],
-      "platforms": [
-        "Android",
-        "Desktop",
-        "iOS",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "November CY2026",
-      "preview": "June CY2026",
-      "modified": "2026-11-05T00:00:11",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=519571"
-    },
-    {
       "id": 577884,
       "title": "Dynamics 365 Supply Chain Management: Reimagine creation Phase In/Out rules to make it easier for users to enter in large volumes",
       "description": "Reimagine creation Phase In/Out rules. Allow users to pre-select Tables and Fields at Group level that will be populated on every rules. If a Table key field like Product ID is included in the rules, then auto fill related fields with values like Product Name, Product Group etc. Support for Phase In a new Product with out pointing to and old Product. Support Delete of a Dimension or Dimension combination so it no longer appear in timeseries Investigate if rules can be created via Copilot - Cowork",
@@ -3598,27 +3591,6 @@
       "preview": "",
       "modified": "2026-11-04T23:59:50",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577884"
-    },
-    {
-      "id": 571400,
-      "title": "Microsoft Copilot (Microsoft 365): Chat: Access to UBB models via the model selector",
-      "description": "Users will be able to access models that require usage-based billing (UBB) from the model selector in Chat. Tenant admins will need to allocate credits so that users can interact with these models. If users consume their allotted credits, they will be able to request credits from their tenant admins.",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Desktop",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "December CY2026",
-      "preview": "November CY2026",
-      "modified": "2026-11-04T23:59:50",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571400"
     },
     {
       "id": 577893,
@@ -4121,6 +4093,26 @@
       "preview": "May CY2025",
       "modified": "2026-10-28T23:04:31",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=490738"
+    },
+    {
+      "id": 576272,
+      "title": "Copilot Studio: Computer Use for web browsing on Microsoft Copilot Harness",
+      "description": "Enable Microsoft Copilot Studio agents to browse and interact with websites as a native capability powered by the Microsoft Copilot harness. Using natural-language instructions, agents can navigate web pages, extract information, and download files. Agents can then use that information and those files alongside other tools to complete end-to-end workflows, extending their reach beyond configured knowledge sources and API-based integrations.",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot Studio"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "January CY2027",
+      "preview": "November CY2026",
+      "modified": "2026-10-28T20:19:16",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576272"
     }
   ]
 }

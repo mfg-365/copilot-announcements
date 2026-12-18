@@ -1,83 +1,83 @@
 {
-  "generatedAt": "2026-12-17T23:22:25.774Z",
+  "generatedAt": "2026-12-18T23:23:19.502Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-17T23:22:25.774Z"
+      "checkedAt": "2026-12-18T23:23:19.502Z"
     },
     {
       "source": "Microsoft Dynamics 365 Blog",
       "url": "https://www.microsoft.com/en-us/dynamics-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-17T23:22:25.774Z"
+      "checkedAt": "2026-12-18T23:23:19.502Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-17T23:22:25.774Z"
+      "checkedAt": "2026-12-18T23:23:19.502Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-17T23:22:25.774Z"
+      "checkedAt": "2026-12-18T23:23:19.502Z"
     },
     {
       "source": "Microsoft Agent 365 Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=agent-365-blog",
       "itemCount": 17,
-      "checkedAt": "2026-12-17T23:22:25.774Z"
+      "checkedAt": "2026-12-18T23:23:19.502Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-17T23:22:25.774Z"
+      "checkedAt": "2026-12-18T23:23:19.502Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-17T23:22:25.774Z"
+      "checkedAt": "2026-12-18T23:23:19.502Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-17T23:22:25.774Z"
+      "checkedAt": "2026-12-18T23:23:19.502Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 13,
-      "checkedAt": "2026-12-17T23:22:25.774Z"
+      "checkedAt": "2026-12-18T23:23:19.502Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-17T23:22:25.774Z"
+      "checkedAt": "2026-12-18T23:23:19.502Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 6,
-      "checkedAt": "2026-12-17T23:22:25.774Z"
+      "checkedAt": "2026-12-18T23:23:19.502Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 8,
-      "checkedAt": "2026-12-17T23:22:25.774Z"
+      "checkedAt": "2026-12-18T23:23:19.502Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 6,
-      "checkedAt": "2026-12-17T23:22:25.774Z"
+      "checkedAt": "2026-12-18T23:23:19.502Z"
     }
   ],
   "count": 100,
@@ -901,6 +901,14 @@
       "date": "2026-10-19T16:14:07.000Z"
     },
     {
+      "title": "Beyond Analysis: Copilot Gets to Work in Excel",
+      "link": "https://techcommunity.microsoft.com/t5/excel-blog/beyond-analysis-copilot-gets-to-work-in-excel/ba-p/4517581",
+      "description": "Excel has always been where work gets done. The best outcomes in Excel rarely come from a single analysis. They come from bringing in the right data, preparing it with confidence, applying the processes you trust, and turning the result int",
+      "categories": [],
+      "source": "Excel Blog (Tech Community)",
+      "date": "2026-10-16T16:25:51.000Z"
+    },
+    {
       "title": "Delegate shared business processes to agents that are more persistent and proactive with Microsoft Copilot Studio",
       "link": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/delegate-shared-business-processes-to-agents-that-are-more-persistent-and-proactive-with-microsoft-copilot-studio/",
       "description": "Build persistent agents in Microsoft Copilot Studio with agent accounts, memory, and triggers to run recurring business processes.",
@@ -926,14 +934,6 @@
       "categories": [],
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "date": "2026-10-14T13:00:15.000Z"
-    },
-    {
-      "title": "Building Trust-Aware Controls for AI: Differentiated handling of untrusted content",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/building-trust-aware-controls-for-ai-differentiated-handling-of/ba-p/4562160",
-      "description": "As organizations adopt generative AI into daily workflows, they face a new class of security challenges that do not fit traditional models of access control, identity, or data protection. One of the most important is indirect prompt injecti",
-      "categories": [],
-      "source": "Microsoft Copilot Blog (Tech Community)",
-      "date": "2026-10-13T15:01:57.000Z"
     }
   ]
 }
