@@ -1,12 +1,58 @@
 {
-  "generatedAt": "2026-12-20T23:07:26.740Z",
+  "generatedAt": "2026-12-22T01:58:26.309Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
-  "totalCopilotFeatures": 911,
+  "totalCopilotFeatures": 912,
   "counts": {
     "inDevelopment": 176,
     "rollingOut": 24
   },
   "items": [
+    {
+      "id": 566523,
+      "title": "Microsoft Teams: Facilitator follow-up mode",
+      "description": "Chat naturally with Facilitator without tagging it each time.",
+      "status": "In development",
+      "products": [
+        "Microsoft Teams",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Android",
+        "Desktop",
+        "iOS",
+        "Mac",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "April CY2027",
+      "preview": "April CY2027",
+      "modified": "2026-12-22T00:09:31",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=566523"
+    },
+    {
+      "id": 583099,
+      "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
+      "description": "Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data.",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Android",
+        "iOS",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-22T00:03:26",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583099"
+    },
     {
       "id": 583361,
       "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
@@ -2368,31 +2414,6 @@
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581776"
     },
     {
-      "id": 566523,
-      "title": "Microsoft Teams: Facilitator follow-up mode",
-      "description": "Chat naturally with Facilitator without tagging it each time.",
-      "status": "In development",
-      "products": [
-        "Microsoft Teams",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Android",
-        "Desktop",
-        "iOS",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "December CY2026",
-      "modified": "2026-11-20T23:20:27",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=566523"
-    },
-    {
       "id": 560700,
       "title": "Microsoft Teams: AI-powered notes for in-person meetings with Facilitator in Teams Rooms on Android",
       "description": "In addition to capturing real-time notes and meeting outcomes during scheduled or hybrid meetings, the Facilitator agent assists you with notes, decisions and actions for in-person meetings in Teams Rooms on Android. Simply invite Facilitator with one tap of the room console. Meeting notes appear on the front of room display or touch board, are available via meeting recap when shared, and deleted if no one selected. Rest assured no data remains in the room. Available with Teams Rooms Pro.",
@@ -4093,26 +4114,6 @@
       "preview": "May CY2025",
       "modified": "2026-10-28T23:04:31",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=490738"
-    },
-    {
-      "id": 576272,
-      "title": "Copilot Studio: Computer Use for web browsing on Microsoft Copilot Harness",
-      "description": "Enable Microsoft Copilot Studio agents to browse and interact with websites as a native capability powered by the Microsoft Copilot harness. Using natural-language instructions, agents can navigate web pages, extract information, and download files. Agents can then use that information and those files alongside other tools to complete end-to-end workflows, extending their reach beyond configured knowledge sources and API-based integrations.",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot Studio"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "November CY2026",
-      "modified": "2026-10-28T20:19:16",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576272"
     }
   ]
 }

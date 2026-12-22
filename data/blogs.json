@@ -1,87 +1,95 @@
 {
-  "generatedAt": "2026-12-20T23:07:28.583Z",
+  "generatedAt": "2026-12-22T01:58:28.073Z",
   "sources": [
     {
       "source": "Microsoft 365 Blog",
       "url": "https://www.microsoft.com/en-us/microsoft-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-20T23:07:28.583Z"
+      "checkedAt": "2026-12-22T01:58:28.073Z"
     },
     {
       "source": "Microsoft Dynamics 365 Blog",
       "url": "https://www.microsoft.com/en-us/dynamics-365/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-20T23:07:28.583Z"
+      "checkedAt": "2026-12-22T01:58:28.073Z"
     },
     {
       "source": "Microsoft Copilot Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-copilot-blog",
       "itemCount": 20,
-      "checkedAt": "2026-12-20T23:07:28.583Z"
+      "checkedAt": "2026-12-22T01:58:28.073Z"
     },
     {
       "source": "Copilot Studio Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=copilot-studio-blog",
       "itemCount": 19,
-      "checkedAt": "2026-12-20T23:07:28.583Z"
+      "checkedAt": "2026-12-22T01:58:28.073Z"
     },
     {
       "source": "Microsoft Agent 365 Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=agent-365-blog",
       "itemCount": 17,
-      "checkedAt": "2026-12-20T23:07:28.583Z"
+      "checkedAt": "2026-12-22T01:58:28.073Z"
     },
     {
       "source": "Microsoft Power Platform Blog (Copilot Studio)",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/product/copilot-studio/feed/",
       "itemCount": 10,
-      "checkedAt": "2026-12-20T23:07:28.583Z"
+      "checkedAt": "2026-12-22T01:58:28.073Z"
     },
     {
       "source": "Microsoft AI at Work Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-20T23:07:28.583Z"
+      "checkedAt": "2026-12-22T01:58:28.073Z"
     },
     {
       "source": "Microsoft Copilot Studio Blog",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/feed/",
       "itemCount": 9,
-      "checkedAt": "2026-12-20T23:07:28.583Z"
+      "checkedAt": "2026-12-22T01:58:28.073Z"
     },
     {
       "source": "Microsoft SharePoint Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SPBlog",
       "itemCount": 13,
-      "checkedAt": "2026-12-20T23:07:28.583Z"
+      "checkedAt": "2026-12-22T01:58:28.073Z"
     },
     {
       "source": "Excel Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=ExcelBlog",
       "itemCount": 14,
-      "checkedAt": "2026-12-20T23:07:28.583Z"
+      "checkedAt": "2026-12-22T01:58:28.073Z"
     },
     {
       "source": "Microsoft 365 Insider Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365InsiderBlog",
       "itemCount": 6,
-      "checkedAt": "2026-12-20T23:07:28.583Z"
+      "checkedAt": "2026-12-22T01:58:28.073Z"
     },
     {
       "source": "Microsoft Teams Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog",
       "itemCount": 8,
-      "checkedAt": "2026-12-20T23:07:28.583Z"
+      "checkedAt": "2026-12-22T01:58:28.073Z"
     },
     {
       "source": "Microsoft OneDrive Blog (Tech Community)",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=onedriveblog",
       "itemCount": 6,
-      "checkedAt": "2026-12-20T23:07:28.583Z"
+      "checkedAt": "2026-12-22T01:58:28.073Z"
     }
   ],
   "count": 100,
   "items": [
+    {
+      "title": "How we're building a better Copilot for legal work",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404",
+      "description": "Why legal work needs its own evaluations Legal teams live in Word. Contracts are drafted, negotiated, reviewed and signed there, often under time pressure and with real obligations at stake. Copilot for Legal brings AI into that work: answe",
+      "categories": [],
+      "source": "Microsoft Copilot Blog (Tech Community)",
+      "date": "2026-12-21T17:08:09.000Z"
+    },
     {
       "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376",
@@ -926,14 +934,6 @@
       "categories": [],
       "source": "Microsoft Copilot Blog (Tech Community)",
       "date": "2026-10-15T15:04:08.000Z"
-    },
-    {
-      "title": "Introducing a team knowledge base, curated by Copilot and agents",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/introducing-a-team-knowledge-base-curated-by-copilot-and-agents/ba-p/4564203",
-      "description": "Collaboration is changing as teams of humans and agents now work together to get more done. That’s why we’ve evolved Copilot to empower these human-agent teams: just last month, we announced copilot​ in Teams, Autopilot as your digital team",
-      "categories": [],
-      "source": "Microsoft SharePoint Blog (Tech Community)",
-      "date": "2026-10-14T13:00:15.000Z"
     }
   ]
 }

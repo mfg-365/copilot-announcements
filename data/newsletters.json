@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:07:28.639Z",
+  "generatedAt": "2026-12-22T01:58:28.127Z",
   "count": 12,
   "currentEdition": "2026-12",
   "editions": [
@@ -12,14 +12,22 @@
       "title": "December 2026 Copilot Update",
       "intro": "A customer-ready roundup of the most important Microsoft Copilot news, practical ideas and upcoming capabilities from December 2026.",
       "feature": {
-        "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
-        "summary": "Different work calls for different models. That's why we bring frontier models from multiple providers into Microsoft Copilot, so you can choose the right one for each task and switch as the work changes. Today, we're adding OpenAI's GPT-6.",
-        "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376",
-        "date": "2026-12-17T22:24:10.000Z",
+        "title": "How we're building a better Copilot for legal work",
+        "summary": "Why legal work needs its own evaluations Legal teams live in Word. Contracts are drafted, negotiated, reviewed and signed there, often under time pressure and with real obligations at stake. Copilot for Legal brings AI into that work: answe",
+        "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404",
+        "date": "2026-12-21T17:08:09.000Z",
         "label": "Microsoft Copilot Blog (Tech Community)",
         "kind": "blog"
       },
       "stories": [
+        {
+          "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
+          "summary": "Different work calls for different models. That's why we bring frontier models from multiple providers into Microsoft Copilot, so you can choose the right one for each task and switch as the work changes. Today, we're adding OpenAI's GPT-6.",
+          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-openai-s-gpt-6-3-astra-in-microsoft-copilot/ba-p/4583376",
+          "date": "2026-12-17T22:24:10.000Z",
+          "label": "Microsoft Copilot Blog (Tech Community)",
+          "kind": "blog"
+        },
         {
           "title": "Now available: Work IQ context enhancements for agents",
           "summary": "Work IQ helps Copilot and agents understand your work through three foundational capabilities: context, memory and skills. It already finds the right content for your question, but files aren’t written for AI. A single document can hold sca",
@@ -35,7 +43,9 @@
           "date": "2026-12-17T00:47:28.000Z",
           "label": "Excel Blog (Tech Community)",
           "kind": "blog"
-        },
+        }
+      ],
+      "reads": [
         {
           "title": "The Expense Agent in Dynamics 365 Business Central is now generally available",
           "summary": "The Expense Agent in Microsoft Dynamics 365 Business Central is now generally available, bringing AI-powered automation to expense reporting. It helps businesses simplify expense management, reduce manual work, and streamline everyday finan",
@@ -43,9 +53,7 @@
           "date": "2026-12-16T17:09:31.000Z",
           "label": "Microsoft Dynamics 365 Blog",
           "kind": "blog"
-        }
-      ],
-      "reads": [
+        },
         {
           "title": "How Microsoft Agent 365 brings third-party agents into view",
           "summary": "Managing, governing, and securing agents starts with seeing which agents are running and what they do. Microsoft Agent 365, the observability platform for AI, gives IT and security a shared view across Microsoft and third-party agents. Supp",
@@ -68,14 +76,6 @@
           "link": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/science-spotlight-ai-models-keep-getting-smarter-are-your/ba-p/4581522",
           "date": "2026-12-16T14:00:00.000Z",
           "label": "Microsoft SharePoint Blog (Tech Community)",
-          "kind": "blog"
-        },
-        {
-          "title": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot",
-          "summary": "No single model is best at everything. That's why Copilot brings models from multiple providers into one governed experience, so you can pick the model that fits the task and switch when another fits better. Today we're adding more choices.",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in/ba-p/4582112",
-          "date": "2026-12-15T20:07:50.000Z",
-          "label": "Microsoft Copilot Blog (Tech Community)",
           "kind": "blog"
         }
       ],
