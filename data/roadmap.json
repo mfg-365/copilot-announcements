@@ -1,12 +1,108 @@
 {
-  "generatedAt": "2026-12-27T23:31:04.845Z",
+  "generatedAt": "2026-12-29T02:48:06.835Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
-  "totalCopilotFeatures": 903,
+  "totalCopilotFeatures": 907,
   "counts": {
-    "inDevelopment": 177,
-    "rollingOut": 23
+    "inDevelopment": 180,
+    "rollingOut": 20
   },
   "items": [
+    {
+      "id": 583881,
+      "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
+      "description": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with when reopening Share. Co-owners can edit and run the workflow.",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot Studio"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "February CY2027",
+      "preview": "",
+      "modified": "2026-12-29T00:15:13",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583881"
+    },
+    {
+      "id": 583880,
+      "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC",
+      "description": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with when reopening Share. Co-owners can edit and run the workflow.",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot Studio"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-29T00:15:13",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583880"
+    },
+    {
+      "id": 583879,
+      "title": "Copilot Studio: Service principal owner for workflows in GCC High",
+      "description": "Workflows can now be owned by a service principal (a Microsoft Entra app registration) instead of a named user account.",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot Studio"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "February CY2027",
+      "preview": "",
+      "modified": "2026-12-29T00:15:13",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583879"
+    },
+    {
+      "id": 583878,
+      "title": "Copilot Studio: Service principal owner for workflows in GCC",
+      "description": "In GCC, workflows can now be owned by a service principal, a Microsoft Entra app registration, instead of a named user account.",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot Studio"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-29T00:15:13",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583878"
+    },
+    {
+      "id": 582581,
+      "title": "Power Automate: Build and maintain desktop flows with AI coding assistants using the Power Automate for desktop MCP server",
+      "description": "We're introducing the Power Automate for desktop MCP server in public preview, enabling makers to create, troubleshoot, and maintain desktop flows using their preferred AI coding assistants, including GitHub Copilot CLI , Claude Code , Codex , Cursor , and OpenCode . By connecting AI coding assistants to Power Automate for desktop through the Model Context Protocol (MCP), makers can describe what they want to automate in natural language and use AI to build or modify desktop flows. What's new AI-assisted flow authoring : Create desktop flows from natural language instructions, reducing the need to manually configure individual actions. Troubleshooting and maintenance: Use AI coding assistants to understand existing flows, investigate issues, and make changes through natural language instructions. Bring your preferred AI coding assistant: Connect compatible AI coding CLIs to Power Automate for desktop through the MCP server. Computer use-assisted UI automation authoring: Leverage the computer use capabilities of supported AI models to interact with applications, identify UI elements, capture selectors, and generate deterministic UI automation actions. Integrated designer terminal: Access your AI coding CLI directly within the Power Automate for desktop designer to create, modify, and troubleshoot flows without switching between applications. AI-assisted authoring with deterministic execution The MCP server enables makers to use AI during flow creation while retaining traditional RPA execution. For example, an AI coding assistant can use computer use capabilities to identify UI elements and generate corresponding Power Automate for desktop actions. Once created, these actions execute through PAD's automation framework without requiring the AI model to repeat the same interactions at runtime. This approach helps organizations reduce AI consumption during recurring executions while continuing to use their existing Power Automate licensing.",
+      "status": "In development",
+      "products": [
+        "Power Automate"
+      ],
+      "platforms": [
+        "Desktop"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "March CY2027",
+      "preview": "February CY2027",
+      "modified": "2026-12-29T00:04:11",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582581"
+    },
     {
       "id": 573362,
       "title": "Dynamics 365 Business Central: Copilot and agents - Enable Microsoft Copilot chat experience",
@@ -4011,105 +4107,6 @@
       "preview": "",
       "modified": "2026-10-29T23:01:00",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=554934"
-    },
-    {
-      "id": 575278,
-      "title": "Microsoft Contact Center Intelligence: Universal connector for self-service omnichannel agents",
-      "description": "Bring Microsoft AI to the contact center platform of your choice with the Universal Connector. Organizations can now integrate Microsoft self-service voice and chat agents with virtually any contact center using a simple API-based approach. The Universal Connector enables seamless handoff from AI agents to human representatives while preserving the full conversation context, ensuring a connected and personalized customer experience across every interaction. This flexibility allows organizations to modernize at their own pace by bringing AI-powered experiences to their existing contact center investments without requiring a costly migration or platform replacement. Whether supporting voice or chat experiences, customers can quickly extend intelligent self-service capabilities while maintaining continuity across AI and human-assisted engagements.",
-      "status": "Rolling out",
-      "products": [
-        "Microsoft Contact Center Intelligence"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "November CY2026",
-      "preview": "October CY2026",
-      "modified": "2026-10-28T23:04:31",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575278"
-    },
-    {
-      "id": 575274,
-      "title": "Microsoft Contact Center Intelligence: Tools",
-      "description": "Tools are building blocks that let your agent interact with external systems. Tools expand what your agent can do, and your agent can perform various actions in response to user requests or autonomous triggers. Each tool represents a specific capability that your agent can perform. For example, you can equip your agent with tools that perform tasks like: Send emails by using the Office 365 Outlook connector Check the current weather conditions and forecasts Read and write data from Dataverse Read and post messages to Teams",
-      "status": "In development",
-      "products": [
-        "Microsoft Contact Center Intelligence"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "November CY2026",
-      "preview": "October CY2026",
-      "modified": "2026-10-28T23:04:31",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575274"
-    },
-    {
-      "id": 574113,
-      "title": "Dynamics 365 Contact Center: Historical analytics",
-      "description": "Contact Center historical analytics provides out-of-box historical reporting for Dynamics 365 Contact Center, built on a shared analytics foundation. It moves reporting from heavier workload-specific Power BI models toward a shared analytics foundation with conformed facts, shared dimensions, pre-built aggregations, and common definitions across conversations, sessions, agents, queues, channels, CSAT, handle time, and operational KPIs. Customers can continue using out-of-box Power BI reports while gaining extensibility through Fabric, Direct Lake, SQL, Spark, and custom lakehouse models.",
-      "status": "Rolling out",
-      "products": [
-        "Dynamics 365 Contact Center",
-        "Dynamics 365 Customer Service"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "October CY2026",
-      "preview": "",
-      "modified": "2026-10-28T23:04:31",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=574113"
-    },
-    {
-      "id": 574112,
-      "title": "Dynamics 365 Customer Service: Shared analytics for historical reporting",
-      "description": "Dynamics 365 Customer Service provides out-of-the-box historical reporting built on a shared analytics foundation: a scalable, open, and AI-ready data foundation for Customer Experience and AI analytics scenarios across Dynamics 365. It uses a lakehouse-based architecture that can scale with data volume, supports curated analytics datasets for direct querying, and enables consistent reporting and semantic definitions across reports, agents, and copilots.",
-      "status": "Rolling out",
-      "products": [
-        "Dynamics 365 Contact Center",
-        "Dynamics 365 Customer Service"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "October CY2026",
-      "preview": "",
-      "modified": "2026-10-28T23:04:31",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=574112"
-    },
-    {
-      "id": 571306,
-      "title": "Microsoft Purview: Data Lifecycle Management-Legacy Teams retention policies covering Copilot will be treated as Teams-only",
-      "description": "Some existing retention policies scoped to Microsoft Teams may currently also apply to Microsoft 365 Copilot interactions. As part of an upcoming change, these legacy Teams retention policies will be converted to—and treated as—Teams-only policies. They will no longer implicitly govern Copilot workloads.",
-      "status": "In development",
-      "products": [
-        "Microsoft Purview"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "January CY2027",
-      "preview": "",
-      "modified": "2026-10-28T23:04:31",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571306"
     }
   ]
 }
