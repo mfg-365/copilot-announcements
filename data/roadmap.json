@@ -1,12 +1,51 @@
 {
-  "generatedAt": "2026-12-29T02:48:06.835Z",
+  "generatedAt": "2026-12-30T01:13:17.431Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
-  "totalCopilotFeatures": 907,
+  "totalCopilotFeatures": 908,
   "counts": {
-    "inDevelopment": 180,
-    "rollingOut": 20
+    "inDevelopment": 181,
+    "rollingOut": 19
   },
   "items": [
+    {
+      "id": 583883,
+      "title": "Copilot Studio: Agent triggers for GCCHigh",
+      "description": "Triggers let agents respond to events or run on a schedule instead of waiting for someone to start a conversation. They can follow up on a new request, respond to a business update, or handle recurring tasks. This helps teams reduce manual effort, act sooner, and keep work moving.",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot Studio"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "February CY2027",
+      "preview": "",
+      "modified": "2026-12-30T00:00:14",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583883"
+    },
+    {
+      "id": 576285,
+      "title": "Power Apps: Expand model access and Maker Studio availability for generative pages via GitHub",
+      "description": "Connect your GitHub account to access additional model options for the built-in gen page coding agent directly in the generative page designer in Maker Studio. Makers can use the agent to create and refine generative pages without leaving the Power Apps authoring experience. This integration also brings Maker Studio generative page authoring to regions without dedicated Power Apps GPU capacity. Model availability through GitHub may evolve over time, and requests made through this connection consume the maker’s GitHub credits. Availability Field Value Release Channel Weekly Version 2612.2 Applies to Model-driven apps Feature Scope Admins or makers",
+      "status": "In development",
+      "products": [
+        "Power Apps"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "February CY2027",
+      "preview": "December CY2026",
+      "modified": "2026-12-29T23:57:46",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576285"
+    },
     {
       "id": 583881,
       "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
@@ -2627,26 +2666,6 @@
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=564615"
     },
     {
-      "id": 576285,
-      "title": "Power Apps: Expand model access and Maker Studio availability for generative pages via GitHub",
-      "description": "Connect your GitHub account to access additional model options for the built-in gen page coding agent directly in the generative page designer in Maker Studio. Makers can use the agent to create and refine generative pages without leaving the Power Apps authoring experience. This integration also brings Maker Studio generative page authoring to regions without dedicated Power Apps GPU capacity. Model availability through GitHub may evolve over time, and requests made through this connection consume the maker’s GitHub credits. Availability Field Value Release Channel Not applicable Applies to Model-driven apps Feature Scope Admins or makers",
-      "status": "In development",
-      "products": [
-        "Power Apps"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "March CY2027",
-      "preview": "December CY2026",
-      "modified": "2026-11-19T23:44:17",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576285"
-    },
-    {
       "id": 569608,
       "title": "Microsoft Teams: Enable agents for existing applications in your organization",
       "description": "For third-party applications already being used in your organization, admins can now discover and enable the corresponding Teams agents from within the Teams Admin Center. Admins receive recommendations for high-value agents and gain visibility into any required configuration changes during the enablement workflow. These agents increase employee productivity by bringing their everyday applications into the flow of work in Teams. This helps organizations get more value from their existing software investments and unlocks more surfaces for the tools their users already rely on.",
@@ -4083,30 +4102,6 @@
       "preview": "December CY2026",
       "modified": "2026-10-29T23:01:00",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573256"
-    },
-    {
-      "id": 554934,
-      "title": "Microsoft Copilot (Microsoft 365): Copilot Chat in Outlook expands to reason over inbox, calendar, and enterprise data",
-      "description": "Copilot Chat in Outlook expanding to support reasoning over a user's entire inbox, calendar and other enterprise data for Microsoft 365 Copilot Chat users (without a Microsoft 365 Copilot license) .",
-      "status": "Rolling out",
-      "products": [
-        "Outlook",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Android",
-        "Desktop",
-        "iOS",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "October CY2026",
-      "preview": "",
-      "modified": "2026-10-29T23:01:00",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=554934"
     }
   ]
 }
