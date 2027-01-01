@@ -1,8 +1,57 @@
 {
-  "generatedAt": "2026-12-31T00:54:23.573Z",
-  "count": 12,
-  "currentEdition": "2026-12",
+  "generatedAt": "2027-01-01T01:13:27.181Z",
+  "count": 13,
+  "currentEdition": "2027-01",
   "editions": [
+    {
+      "id": "2027-01",
+      "year": 2027,
+      "month": 1,
+      "monthLabel": "January 2027",
+      "subject": "Microsoft Copilot monthly update — January 2027",
+      "title": "January 2027 Copilot Update",
+      "intro": "A customer-ready roundup of the most important Microsoft Copilot news, practical ideas and upcoming capabilities from January 2027.",
+      "feature": {
+        "title": "2026 Year in Review",
+        "summary": "Excel in 2026: A Year of Community, Capability, and Copilot As 2026 comes to a close, one thing is clear: Excel is no longer just where you analyze work. It's where work gets done. And more importantly, it's where a global community comes t",
+        "link": "https://techcommunity.microsoft.com/t5/excel-blog/2026-year-in-review/ba-p/4573870",
+        "date": "2026-12-29T16:19:22.000Z",
+        "label": "Excel Blog (Tech Community)",
+        "kind": "blog"
+      },
+      "stories": [],
+      "reads": [],
+      "prompt": {
+        "title": "Turn updates into an executive brief",
+        "text": "Using these updates, create a one-page executive brief with: what changed, why it matters, decisions needed, and three actions for our organization. Keep it concrete and link every recommendation to an update."
+      },
+      "roadmap": [
+        {
+          "title": "Copilot Code",
+          "description": "Copilot Code is a new AI-powered coding experience in Microsoft Copilot that helps people turn ideas into working software, starting from the work they already do and building through natural language, grounded in their work by Work IQ.…",
+          "status": "Rolling out",
+          "availability": "December CY2026",
+          "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571887",
+          "product": "Microsoft Copilot (Microsoft 365)"
+        },
+        {
+          "title": "Enhanced prompt categories for Microsoft 365 Copilot",
+          "description": "Enhanced prompt categories provide a detailed view of Copilot Chat usage by users with a Microsoft 365 Copilot license. Copilot Chat prompts are classified into 13 categories and 41 subcategories, which show how users apply Copilot Chat…",
+          "status": "Rolling out",
+          "availability": "December CY2026",
+          "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581736",
+          "product": "Microsoft Viva"
+        },
+        {
+          "title": "Dynamics 365 Contact Center: Biometric authentication and fraud detection",
+          "description": "Together, voice biometric authentication and fraud detection deliver business value by reducing fraud and agent operating costs in contact centers (note: these two capabilities can be used independently or together). Voice biometric…",
+          "status": "Rolling out",
+          "availability": "November CY2026",
+          "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575281",
+          "product": "Dynamics 365 Contact Center"
+        }
+      ]
+    },
     {
       "id": "2026-12",
       "year": 2026,
